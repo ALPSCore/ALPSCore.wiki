@@ -4,3 +4,4 @@ Infrastructure
 * [[Continuous build]]
 * [[Website]]
 * [[Repository structure]]
+* [[Github setup]]
