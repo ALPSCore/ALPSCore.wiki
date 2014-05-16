@@ -15,7 +15,7 @@ The website is setup to be available under [http://alpscore.org](http://alpscore
 The webpages themselves are built using [Bootstrap](http://getbootstrap.com/), which is a framework that handles cross-browser/device page layout. [Here](http://getbootstrap.com/components/) you can see examples of things it can do, and can copy paste accordingly.
 
 ## JQuery
-JQuery is used to connect to Github and Cloudbees to pull issue/milestone/job information and populate the web page. The scripts modify the web page adding tables and sections based on the query result
+[JQuery](https://jquery.com/) is used to connect to Github and Cloudbees to pull issue/milestone/job information and populate the web page. The scripts modify the web page adding tables and sections based on the query result
 
 ## Dashboard
 The logic of populating the page with the dashboard is located in the [githubUtil.js](https://github.com/ALPSCore/alpscore.github.io/blob/master/githubUtil.js) javascript library. The webpages simply links and calls the two main functions. See more documentation in the library itself.
