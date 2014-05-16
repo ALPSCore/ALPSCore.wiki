@@ -7,6 +7,9 @@ The [continuous](http://en.wikipedia.org/wiki/Continuous_integration) [build](ht
 ## Jenkins
 [Jenkins](http://jenkins-ci.org/) is an open source build server, which can schedule build jobs, run tests and keep the build history. [Our instance of Jenkins](https://alpscore.ci.cloudbees.com/) is hosted at Cloudbees (we are the main developers of Jenkins).
 
+## Restart Jenkins
+In the event that Jenkins is misbehaving, and before calling support, it may be useful to try to restart it by following this [link](https://alpscore.ci.cloudbees.com/restart)
+
 ## Build environments and dependencies
 Currently Cloudbees offers two images for the environment to build jobs: fedora and osx. Dependencies like boost and openmpi are built, tarred up and stored in the [webdav repositories on Cloudbees](https://forge.cloudbees.com/a/alpscore). The Linux dependencies are stored on the private repository, as it available as a mounted directory on the Linux systems under /private/alpscore. The OSX dependencies are available in the release repository (the private repository is not mounted) and accessed through unauthenticated wget. Dependencies are untarred in the $HOME directory, and suitable environment variable are set for the master build script to use them.
 
