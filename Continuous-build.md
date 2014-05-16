@@ -12,6 +12,9 @@ Currently Cloudbees offers two images for the environment to build jobs: fedora 
 
 [A number of jobs](https://alpscore.ci.cloudbees.com/view/Dependencies/) are already setup for the Fedora dependency build. They typically wget the source tarball, build locally, and tar up. The upload step to webdav must be done manually.
 
+## Unit test report
+[Google test is configured](http://schneide.wordpress.com/2014/01/27/integrating-googletest-in-cmake-projects-and-jenkins/) to generate xml output for the tests. Jenkins is configured to expect those files to match <repo-root>/build.tmp/<modulename>/test/<testname>.xml. To modify the setup, open the Job, click Configure on the left, go the post-action task, Publish JUnit test result report, Test report XMLs.
+
 ## Mac jobs
 By default, jobs will run on fedora. To run a job on OSX, when configuring the job, check "Restrict where this project can be run" and put "osx" as a label.
 
