@@ -3,7 +3,8 @@ The directory structure of the main repository is as follows:
 
     root
      | 
-     --- import        Imported source code from svn
+     --- import        Imported source code from svn.
+     |    |            Files will be moved to the appropriate module once created
      |    |
      |    --- src
      |    --- test
