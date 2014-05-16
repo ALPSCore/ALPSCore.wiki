@@ -20,5 +20,11 @@ The webpages themselves are built using [Bootstrap](http://getbootstrap.com/), w
 ## Dashboard
 The logic of populating the page with the dashboard is located in the [githubUtil.js](https://github.com/ALPSCore/alpscore.github.io/blob/master/githubUtil.js) javascript library. The webpages simply links and calls the two main functions. See more documentation in the library itself.
 
+## Issues
+The issues displayed on the main page are organized as follows:
+* One panel for each open milestone, with both open and closed issues for that milestone. (The panel disappears once the milestone is closed)
+* One panel with all the open issues marked as ongoing. (The issues go away once they are closed)
+If an issue is both marked as ongoing and associated with a milestone, it will appear more than once.
+
 ## Jenkins jobs
 The list of jobs shown on the main page is the list of jobs available in the [ALPSCore Jenkins view](https://alpscore.ci.cloudbees.com/view/ALPSCore/). Adding and removing jobs there will change the list on the web site as well. To add and remove jobs login to Cloudbees, go to the view and click on Edit View on the left side.
