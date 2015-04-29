@@ -1,3 +1,4 @@
 * [[Home]]
 * [[Overview]]
 * [[Tutorials]]
+* [[Installation]]
