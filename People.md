@@ -1,4 +1,4 @@
-#Current lead developer
+#Lead Developer
 
 [Alexander Gaenko](https://www.linkedin.com/in/alexandergaenko), University of Michigan, Ann Arbor
 
