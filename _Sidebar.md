@@ -2,4 +2,7 @@
 * [[Overview]]
 * [[Tutorials]]
 * [[Installation]]
+* [[Developer | Developer guidelines]]
 * [[Physics]]
+* [[People]]
+* [[Institutions]]
