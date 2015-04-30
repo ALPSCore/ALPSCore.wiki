@@ -2,7 +2,7 @@
 
 To install ALPSCore, the following is needed:
 
-1. Reasonably new C++ compiler: gcc >= 4.2, Intel >= 10.0,  Clang >= 3.2
+1. Reasonably new C++ compiler: g++ >= 4.2, Intel >= 10.0,  Clang >= 3.2
 
 1. CMake >= 2.8.12
 
