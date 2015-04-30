@@ -6,7 +6,7 @@ To install ALPSCore, the following is needed:
 
 1. CMake >= 2.8.12
 
-1. HDF5 library
+1. HDF5 library (? which exact package? hdf5-dev? How to verify what I have?)
 
 1. Boost >= 1.54 
 
