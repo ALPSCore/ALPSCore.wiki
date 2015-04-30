@@ -10,6 +10,8 @@ To install ALPSCore, the following is needed:
 
 1. Boost >= 1.54  (? libboost-all-dev)
 
+1. Subversion (needed to retrieve gtest)
+
 ## Obtaining ALPSCore
 
 The ALPSCore package can be obtained by following methods:
