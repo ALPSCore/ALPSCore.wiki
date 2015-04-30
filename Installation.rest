@@ -16,11 +16,11 @@ Obtaining ALPSCore.
 
 The ALPSCore package can be obtained by following methods:
 
-1. Cloning Git repository at https://github.com/ALPSCore/ALPSCore.git::
+* Cloning Git repository at https://github.com/ALPSCore/ALPSCore.git::
 
      $ git clone https://github.com/ALPSCore/ALPSCore.git
 
-2. Downloading a release tarball from
+* Downloading a release tarball from
    https://github.com/ALPSCore/ALPSCore/archive/v0.3.1.tar.gz , e.g: ::
 
     $ echo 'file(DOWNLOAD https://github.com/ALPSCore/ALPSCore/archive/v0.3.1.tar.gz ./ALPSCore.tar.gz SHOW_PROGRESS)' \
@@ -28,7 +28,7 @@ The ALPSCore package can be obtained by following methods:
 
 .. FIXME: URL depends on the release; downloaded archive name depends on the downloader!
 
-3. In a near future, OS-specific packages will be available for download.
+* In a near future, OS-specific packages will be available for download.
 
 The installation procedure.
 ===========================
