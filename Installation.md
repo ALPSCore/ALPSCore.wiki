@@ -105,3 +105,10 @@ following lines to your project's ``CMakeLists.txt``:
         
         # Use ALPSCore_LIBRARIES variable to link to ALPSCore 
         target_link_libraries(your_project_target ${ALPSCore_LIBRARIES})
+
+You can see a [`CMakeLists.txt`](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/mc/01-c%2B%2B/CMakeLists.txt) in an [example project](https://github.com/ALPSCore/ALPSCore/tree/master/tutorials/mc/01-c%2B%2B) at https://github.com/ALPSCore/ALPSCore/tree/master/tutorials/mc/01-c%2B%2B . To build the project:
+
+        $ mkdir ~/alpscore-tutorial
+        $ cd ~/alpscore-tutorial
+        $ env ALPSCore_DIR=/where/to/install/ALPSCore cmake /path/to/the/tutorials/mc/01-c++
+        $ make
