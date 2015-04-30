@@ -1,22 +1,20 @@
-Prerequisites.
-==============
+## Prerequisites
 
 To install ALPSCore, the following is needed:
 
-#) Reasonably new C++ compiler: gcc >= 4.2, Intel >= 10.0,  Clang >= 3.2
+1. Reasonably new C++ compiler: gcc >= 4.2, Intel >= 10.0,  Clang >= 3.2
 
-#) CMake >= 2.8.12
+1. CMake >= 2.8.12
 
-#) HDF5 library
+1. HDF5 library
 
-#) Boost >= 1.54 
+1. Boost >= 1.54 
 
-Obtaining ALPSCore.
-===================
+## Obtaining ALPSCore
 
 The ALPSCore package can be obtained by following methods:
 
-* Cloning Git repository at https://github.com/ALPSCore/ALPSCore.git::
+* Cloning Git repository at https://github.com/ALPSCore/ALPSCore.git:
 
      $ git clone https://github.com/ALPSCore/ALPSCore.git
 
@@ -30,8 +28,7 @@ The ALPSCore package can be obtained by following methods:
 
 * In a near future, OS-specific packages will be available for download.
 
-The installation procedure.
-===========================
+## The installation procedure
 
 .. FIXME: depends on the shell used!
 
@@ -90,8 +87,7 @@ supported builds are out-of-source.
 The ALPScore will be installed in the directory specified in step 3
 (``/where/to/install/ALPSCore`` in this example).
 
-How to use ALPSCore
-===================
+## How to use ALPSCore
 
 To use ALPSCore, your project must utilize CMake build system. Add the
 following lines to your project's ``CMakeLists.txt``: ::
