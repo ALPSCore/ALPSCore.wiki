@@ -8,7 +8,7 @@ To install ALPSCore, the following is needed:
 
 1. HDF5 library (? which exact package? hdf5-dev? How to verify what I have?)
 
-1. Boost >= 1.54 
+1. Boost >= 1.54  (? libboost-all-dev)
 
 ## Obtaining ALPSCore
 
