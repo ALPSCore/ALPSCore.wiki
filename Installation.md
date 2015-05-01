@@ -25,21 +25,12 @@ The ALPSCore package can be obtained by following methods:
 
 * From release tarball:
    1. Download a release tarball from
-      https://github.com/ALPSCore/ALPSCore/archive/v0.3.1.tar.gz , e.g:
+      [https://github.com/ALPSCore/ALPSCore/releases](https://github.com/ALPSCore/ALPSCore/releases).
 
-           $ echo 'file(DOWNLOAD https://github.com/ALPSCore/ALPSCore/archive/v0.3.1.tar.gz ./ALPSCore.tar.gz SHOW_PROGRESS)' \
-             | cmake -P /dev/stdin 
-
-      *FIXME*: URL depends on the release; downloaded archive name depends on the downloader!
-
-      *FIXME*: The above CMake command does not always work --- use `wget` or `curl` instead?
-
-   1. Unpack the tarball and change into the created
-   directory: 
+   1. Rename the downloaded tarball to ALPSCore.tar.gz (or ALPSCore.zip, if you chose the zip version), unpack it and change into the created directory: 
 
             $ tar -xzf ALPSCore.tar.gz
             $ cd ALPSCore*/
-
 
 * In a near future, OS-specific packages will be available via package repositories. For now, package files that automatically configure and install the package are [available](https://github.com/ALPSCore/packaging) for [macports](http://macports.org), [homebrew](http://brew.sh/), and [gentoo](http://gentoo.org).
 
