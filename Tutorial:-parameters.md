@@ -4,7 +4,7 @@ A typical simulation will need a series of parameters to define its behavior. Fo
 
 ## Examples
 
-* **Setting parameters from command-line options** - This example shows how to read parameters from the command-line. This is particularly useful when you studying how the code behaves when changing values of the parameters, or when one wants to automate (through python or shell scripts) running the code through different sets of parameter configurations.
+* **[[Setting parameters from command-line options|https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/params/cmd_params/main.cpp#L8]]** - This example shows how to read parameters from the command-line. This is particularly useful when you studying how the code behaves when changing values of the parameters, or when one wants to automate (through python or shell scripts) running the code through different sets of parameter configurations.
 
 * **Setting parameters programmatically** - This example shows how to read/change parameters within your C/C++ program. This can be useful when validating parameters, making sure they fit some constrain, or when calculating missing parameters based on the given ones.
 
