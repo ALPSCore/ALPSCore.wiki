@@ -64,11 +64,11 @@ The ALPSCore library uses CMake as its build system.
 
         $ make
 
-on multicore machines with enough memory you can also run 
+    on multicore machines with enough memory you can also run 
 
-        $ make -j ncpu
+        $ make -j njobs
 
-to run the compilation in parallel.
+    with njobs the number of parallel jobs to run the compilation in parallel.
 
 *FIXME*: More advanced options must be described:
    + Location of HDF5: using HDF5_DIR environment
