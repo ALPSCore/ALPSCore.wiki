@@ -36,10 +36,7 @@ The ALPSCore package can be obtained by following methods:
 
 ## The installation procedure
 
- *FIXME*: depends on the shell used!
-
-The ALPSCore library uses CMake as its build system. The only
-supported builds are out-of-source. 
+The ALPSCore library uses CMake as its build system.
 
 1. Create a build directory and change to it:
 
@@ -67,13 +64,19 @@ supported builds are out-of-source.
 
         $ make
 
+on multicore machines with enough memory you can also run 
+
+        $ make -j ncpu
+
+to run the compilation in parallel.
+
 *FIXME*: More advanced options must be described:
    + Location of HDF5: using HDF5_DIR environment
    + Location of Boost: using Boost_DIR environment
    + Avoiding picking up the wrong Boost
    + Setting ALPSCore behavior.
 
-*FIXME*: Recommend NOT to use -j with a large number: the build is memory-hungry.
+
 
 1. Run the testing:
 
