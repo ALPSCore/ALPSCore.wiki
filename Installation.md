@@ -41,7 +41,7 @@ The ALPSCore package can be obtained by following methods:
             $ cd ALPSCore*/
 
 
-* In a near future, OS-specific packages will be available for download.
+* In a near future, OS-specific packages will be available via package repositories. For now, package files that automatically configure and install the package are [available](https://github.com/ALPSCore/packaging) for [macports](http://macports.org), [homebrew](http://brew.sh/), and [gentoo](http://gentoo.org).
 
 ## The installation procedure
 
