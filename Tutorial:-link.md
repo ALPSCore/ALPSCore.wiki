@@ -15,7 +15,7 @@ A typical simulation will rely on linking the simulation code to the libraries. 
 1. Adapt a [[sample CMakeLists.txt|https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/linking/CMakeLists.txt]] file to reflect your code
 
 1. Compile the code using 
-
+       
       $ cmake .
-
+       
    Note: cmake recommends that you do not build in source. You can do that with  mkdir build; cd build ; cmake ..
