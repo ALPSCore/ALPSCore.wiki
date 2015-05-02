@@ -4,7 +4,8 @@ The tutorials are aimed to showcase the different functionality of ALPSCore. We 
 
 * [[How to use parameters|Tutorial: parameters]] - Provides examples to handle parameters (e.g. read them from command-line, from .ini files, ...)
 
-## Tutorial ideas
+* [[How to link|Tutorial: link]] a project to ALPSCore
 
-1. Linking your project to ALPSCore
+## further tutorial ideas
+
 1. Writing a simple Monte Carlo simulation
