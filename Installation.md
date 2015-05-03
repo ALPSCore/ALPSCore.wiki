@@ -2,20 +2,29 @@
 
 To install ALPSCore, the following is needed:
 
-1. Reasonably new C++ compiler: g++ >= 4.2, Intel >= 10.0,  Clang >= 3.2
-
+1. C++ compiler: g++ >= 4.2, Intel >= 10.0,  Clang >= 3.2
 1. CMake >= 2.8.12
-
 1. HDF5 library >=1.8
+1. Boost >= 1.54  (? libboost-all-dev) 
 
-1. Boost >= 1.54  (? libboost-all-dev)
+Optional requirements:
 
-1. Doxygen (*FIXME* "soft requirement")
-
-1. *FIXME* Subversion (needed to retrieve gtest)
+1. MPI and boost-mpi for compiling multi-cpu versions of the libraries.
+1. Doxygen for creating low-level documentation.
+1. *FIXME* Subversion (needed to retrieve gtest).
 
 ## Obtaining ALPSCore
+### From package managers
+#### Mac OS 
+##### [macports](http://macports.org)
 
+        $ sudo port install alpscore
+##### [homebrew](http://brew.sh/)
+See https://github.com/ALPSCore/packaging/blob/master/homebrew/README.md
+#### [Gentoo Linux](http://gentoo.org)  
+See https://github.com/ALPSCore/packaging/blob/master/gentoo/README.md
+        
+### Manual source installation
 The ALPSCore package can be obtained by following methods:
 
 * Clone Git repository at https://github.com/ALPSCore/ALPSCore.git:
@@ -32,9 +41,7 @@ The ALPSCore package can be obtained by following methods:
             $ tar -xzf ALPSCore.tar.gz
             $ cd ALPSCore*/
 
-* In a near future, OS-specific packages will be available via package repositories. For now, package files that automatically configure and install the package are [available](https://github.com/ALPSCore/packaging) for [macports](http://macports.org), [homebrew](http://brew.sh/), and [gentoo](http://gentoo.org).
-
-## The installation procedure
+#### Compilation and installation procedure
 
 The ALPSCore library uses CMake as its build system.
 
@@ -89,7 +96,7 @@ The ALPSCore library uses CMake as its build system.
 The ALPScore will be installed in the directory specified in step 3
 (``/where/to/install/ALPSCore`` in this example).
 
-## How to use ALPSCore
+## Build your project with ALPSCore
 
 To use ALPSCore, your project must utilize CMake build system. Add the
 following lines to your project's ``CMakeLists.txt``:
