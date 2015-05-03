@@ -1,3 +1,14 @@
+##Table of Contents
+   
+ * [Prerequisites](#prerequisites)
+    * [Obtaining ALPSCore](#obtaining-alpscore)
+      * [From package managers](#from-package-managers)
+      * [Manual source installation](#manual-source-installation)
+        * [Compilation and installation procedure](#compilation-and-installation-procedure)
+    * [Build your project with ALPSCore](#build-your-project-with-alpscore)
+
+<!--- TOC is manually generated using https://github.com/ekalinin/github-markdown-toc -->
+
 ## Prerequisites
 
 To install ALPSCore, the following is needed:
