@@ -18,4 +18,4 @@ A typical simulation will rely on linking the simulation code to the libraries. 
        
         $ cmake .
        
-   Note: cmake recommends that you do not build in source. You can do that with  mkdir build; cd build ; cmake ..
+   Note: cmake recommends that you do not build in source. You can do that with  `mkdir build; cd build ; cmake ..`
