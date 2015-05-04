@@ -10,7 +10,7 @@ A typical simulation will need a series of parameters to define its behavior. Fo
 
 * **[[Setting parameters from a .ini file|https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/params/ini_params/main.cpp#L24]]** - This example shows how to read parameters from a .ini file. This can be useful to switch between different configurations, or when iterating to try and find an optimal set of parameters.
 
-* **Reading/writing from an hdf5 file** - This examples shows how to read/write parameters from an hdf5 file. This is typically use to save/restore the state of some computation. As of now, the hdf5 file format is supported within the same version of ALPSCore, but not between different versions.
+* **[[Reading/writing from an hdf5 file|https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/params/hdf5_params/main.cpp#L18]]** - This examples shows how to read/write parameters from an hdf5 file. This is typically use to save/restore the state of some computation. As of now, the hdf5 file format is supported within the same version of ALPSCore, but not between different versions.
 
 ## References
 
