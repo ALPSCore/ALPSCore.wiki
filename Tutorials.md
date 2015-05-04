@@ -4,6 +4,8 @@ The tutorials are aimed to showcase the different functionality of ALPSCore. We 
 
 * [[How to use parameters|Tutorial: parameters]] - Provides examples to handle parameters (e.g. read them from command-line, from .ini files, ...)
 
+* [[How to use accumulators|Tutorial: accumulators]] - Explain how accumulators can be used to collect data from a simulation.
+
 * [[How to link|Tutorial: link]] a project to ALPSCore
 
 ## further tutorial ideas
