@@ -16,13 +16,13 @@ To install ALPSCore, the following is needed:
 1. C++ compiler: g++ >= 4.2, Intel >= 10.0,  Clang >= 3.2
 1. CMake >= 2.8.12
 1. HDF5 library >=1.8
-1. Boost >= 1.54  (? libboost-all-dev) 
+1. Boost >= 1.54.0
 
 Optional requirements:
 
 1. MPI and boost-mpi for compiling multi-cpu versions of the libraries.
 1. Doxygen for creating low-level documentation.
-1. *FIXME* Subversion (needed to retrieve gtest).
+1. Subversion (needed to retrieve gtest).
 
 ## Obtaining ALPSCore
 ### From package managers
