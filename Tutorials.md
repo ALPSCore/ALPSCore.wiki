@@ -2,11 +2,10 @@ The tutorials are aimed to showcase the different functionality of ALPSCore. We 
 
 ## Tutorial list
 
-* [[How to use parameters|Tutorial: parameters]] - Provides examples to handle parameters (e.g. read them from command-line, from .ini files, ...)
-
-* [[How to use accumulators|Tutorial: accumulators]] - Explain how accumulators can be used to collect data from a simulation.
-
-* [[How to link|Tutorial: link]] a project to ALPSCore
+* **[[How to use hdf5|Tutorial: hdf5]]** - Provides examples to reading and writing data using hdf5.
+* **[[How to use parameters|Tutorial: parameters]]** - Provides examples to handle parameters (e.g. read them from command-line, from .ini files, ...)
+* **[[How to use accumulators|Tutorial: accumulators]]** - Explain how accumulators can be used to collect data from a simulation.
+* **[[How to link to ALPSCore|Tutorial: link]]** - How to set your environment to propertly use ALPSCore.
 
 ## further tutorial ideas
 
