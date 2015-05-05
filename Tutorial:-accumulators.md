@@ -19,3 +19,4 @@ There are four types of accumulators. Each accumulator provides all the function
 ## Examples
 
 * [[Comparing different accumulators|https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/accumulators/compare_accumulators/main.cpp#L20]] - This examples shows how the same data looks when collected with different accumulators. The data produced is auto-correlated, so the no binning will result in an incorrect error estimation.
+* [[Saving/restoring accumulators from hdf5|https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/accumulators/hdf5_accumulators/main.cpp#L21]] - This examples shows how the save and restore accumulators using hdf5. This is particularly useful when resuming a simulation that was previously stopped.
