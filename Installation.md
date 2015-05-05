@@ -34,6 +34,7 @@ Optional requirements:
 See https://github.com/ALPSCore/packaging/blob/master/homebrew/README.md
 #### [Gentoo Linux](http://gentoo.org)  
 See https://github.com/ALPSCore/packaging/blob/master/gentoo/README.md
+#### For other systems: please file an issue to [let us know your system](https://github.com/ALPSCore/ALPSCore/issues?q=is%3Aopen) and we will add package files.
         
 ### Manual source installation
 The ALPSCore package can be obtained by following methods:
