@@ -22,7 +22,6 @@ Optional requirements:
 
 1. MPI and boost-mpi for compiling multi-cpu versions of the libraries.
 1. Doxygen for creating low-level documentation.
-1. Subversion (needed to retrieve gtest).
 
 ## Obtaining ALPSCore
 ### From package managers
