@@ -10,4 +10,5 @@ The tutorials are aimed to showcase the different functionality of ALPSCore. We 
 
 ## further tutorial ideas
 
-1. Writing a simple Monte Carlo simulation
+1. Using MPI to run simulations.
+1. Using hdf5 module to save/load objects of user-defined classes (e.g., matrices).
