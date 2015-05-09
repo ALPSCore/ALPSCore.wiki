@@ -30,9 +30,11 @@ Optional requirements:
 
         $ sudo port install alpscore
 ##### [homebrew](http://brew.sh/)
-See https://github.com/ALPSCore/packaging/blob/master/homebrew/README.md
+
+        $ brew install homebrew
+See https://github.com/ALPSCore/packaging/blob/master/homebrew/ for details
 #### [Gentoo Linux](http://gentoo.org)  
-See https://github.com/ALPSCore/packaging/blob/master/gentoo/README.md
+See https://github.com/ALPSCore/packaging/blob/master/gentoo/ for details
 
 For other systems: please file an issue to [let us know your system](https://github.com/ALPSCore/ALPSCore/issues?q=is%3Aopen) and we will try to add package files.
         
