@@ -31,7 +31,7 @@ Optional requirements:
         $ sudo port install alpscore
 ##### [homebrew](http://brew.sh/)
 
-        $ brew install homebrew
+        $ brew install alpscore
 See https://github.com/ALPSCore/packaging/blob/master/homebrew/ for details
 #### [Gentoo Linux](http://gentoo.org)  
 See https://github.com/ALPSCore/packaging/blob/master/gentoo/ for details
