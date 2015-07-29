@@ -145,7 +145,7 @@ $$ G(i\omega_n) = c_0 + c_1/(i\omega_n) + c_2/(i\omega_n)^2+...$$. High frequenc
 For single frequency Green's functions, the tails are stored as matrices with dimensionality equal to the number of non-frequency indices.
  
     \-- (tail)
-         \-- descriptor: string="INFINITY POLE"
+         \-- descriptor: string="INFINITY_POLE"
          \-- (0) # c_0 matrix
          \-- (1) # c_1 matrix
          \-- (2) # c_2 matrix
@@ -154,4 +154,4 @@ For single frequency Green's functions, the tails are stored as matrices with di
 
 For Green's functions which are not stored in Matsubara frequencies, these coefficients describe the high frequency tails of the function transformed to Matsubara frequencies.
 
-The descriptor specifies the type of high frequency expansion. For the numerically known high frequency behavior described here, it should be "INFINITY POLE"
+The descriptor specifies the type of high frequency expansion. For the numerically known high frequency behavior described here, it should be "INFINITY_POLE"
