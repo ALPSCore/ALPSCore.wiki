@@ -98,10 +98,13 @@ For bosons:  $n=0..(N-1)$ (N grid points) if only positive frequencies are store
 
 ## tail group
 The tail group contains the expansion of the Green's function around Matsubara frequency infinity, written as
-$$ G(i\omega_n) = c_0 + c_1/(i\omega_n) + c_2/(i\omega_n)^2+...$$
-\-- (tail)
-     \-- (0)
-     \-- (1)
-     \-- (2)
-     \-- (3)
-     \-- (...)
+$$ G(i\omega_n) = c_0 + c_1/(i\omega_n) + c_2/(i\omega_n)^2+...$$. High frequency tails are only defined if there is only one Matsubara/imaginary time/ real time/ real frequency axis. They are not defined for multiple-frequency vertex functions.
+
+For single frequency Green's functions, the tails are stored as matrices with dimensionality equal to the number of non-frequency indices.
+ 
+    \-- (tail)
+         \-- (0) # c_0 matrix
+         \-- (1) # c_1 matrix
+         \-- (2) # c_2 matrix
+         \-- (3) # c_3 matrix
+         \-- (...)
