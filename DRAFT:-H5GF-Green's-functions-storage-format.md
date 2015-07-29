@@ -108,3 +108,5 @@ For single frequency Green's functions, the tails are stored as matrices with di
          \-- (2) # c_2 matrix
          \-- (3) # c_3 matrix
          \-- (...)
+
+For Green's functions which are not stored in Matsubara frequencies, these coefficients describe the high frequency tails of the function transformed to Matsubara frequencies.
