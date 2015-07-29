@@ -82,7 +82,7 @@ The domain-specific mesh data comprises datasets that describe the domain on whi
 
 Index meshes describe simple indices (like spin or orbital indices).
 
-### Matsubara frequency
+### Matsubara frequency mesh
 
     \---kind="MATSUBARA"
     \---N :int[] # max. Matsubara frequency index
@@ -95,6 +95,20 @@ This defines the grid $ \omega_n = (2n+1)\pi/\beta $ for fermions, $ \Omega_n = 
 For fermions: $n=0..(N-1)$ (N grid points) if only positive frequencies are stored; $n=-N, -(N-1), .., -1, 0,..(N-1)$ (2N grid points) if both frequencies are stored. 
 
 For bosons:  $n=0..(N-1)$ (N grid points) if only positive frequencies are stored; $n=-(N-1), .., 0,..(N-1)$ (2N-1 grid points) if both frequencies are stored.
+
+### Imaginary time mesh
+
+    \---kind="IMAGINARY_TIME"
+    \---N :int[] # number of time slices
+    \---statistics :int[] # 0:Bosonic 1:Fermionic
+    \---beta :double[] # inverse temperature
+    \---last_point_included :int[] # 0 if the last point is at $\beta$, 1 otherwise (i.e. $\beta/N*(N-1)$)
+
+### Real frequency mesh
+    \---kind="REAL_FREQUENCY"
+    \---omega :double[N] # location of points on the real frequency axis
+    \---statistics :int[] # 0:Bosonic 1:Fermionic
+
 
 ## tail group
 The tail group contains the expansion of the Green's function around Matsubara frequency infinity, written as
