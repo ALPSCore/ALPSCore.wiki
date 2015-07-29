@@ -34,12 +34,12 @@ The H5GF structure is allowed to possess non-specified groups, datasets, or attr
 The root level of an H5GF structure holds a number of groups and is organized as follows:
 
 H5GF root
- \-- kind
- \-- data
- \-- mesh
- \-- tail
- \-- (connectivity)
- \-- (parameters)
+    \-- kind
+    \-- data
+    \-- mesh
+    \-- tail
+    \-- (connectivity)
+    \-- (parameters)
 
 #Data group
 data is a multi-dimensional array with scalar, real or complex-valued values.
