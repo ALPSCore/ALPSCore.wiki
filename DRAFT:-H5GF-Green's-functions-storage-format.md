@@ -60,6 +60,7 @@ mesh contains the grids/meshes on which the Green's function is stored. There is
 Every mesh is itself a group containing the following entries:
 
     \-- kind: char[??]
+    \-- (label: char[??])
     \-- <domain-specific dataset>
     \-- <domain-specific dataset>
     \-- ...
@@ -67,6 +68,9 @@ Every mesh is itself a group containing the following entries:
 
 ###kind
 A string (character array) uniquely identifying the domain of the mesh and the meaning of the mesh-specific datasets that define the parameters of the mesh.
+
+###label
+An optional string labeling the index.
 
 ## Domain-specific mesh data
 The domain-specific mesh data comprises datasets that describe the domain on which this particular index of the green's function is defined. Examples are:  k-meshes defined in the Brillouin zone; frequency meshes defined on bosonic or fermionic Matsubara frequencies; Legendre meshes; time (real or imaginary) meshes; and index meshes (to represent tensor-valued functions).
@@ -76,3 +80,4 @@ The domain-specific mesh data comprises datasets that describe the domain on whi
     \---kind="INDEX"
     \---N:int[] # dimension
 
+Index meshes describe simple indices (like spin or orbital indices). E.g., `G_sigma(...)` could be stored as `G(sigma,...)`.
