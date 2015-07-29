@@ -39,8 +39,7 @@ H5GF root
     \-- data
     \-- mesh
     \-- tail
-    \-- (connectivity)
-    \-- (parameters)
+
 
 #Data group
 data is a multi-dimensional array with scalar, real or complex-valued values.
