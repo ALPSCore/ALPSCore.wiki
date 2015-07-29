@@ -122,14 +122,14 @@ For bosons:  $n=0..(N-1)$ (N grid points) if only positive frequencies are store
     \---kind="MOMENTUM_INDEX"
     \---N :int[] # number of momentum points
     \---spatial_dimension: int[] #1 for 1-d points, 2 for 2d points, 3 for 3d points
-    \---k : double[N][kx][ky][kz] # location of the k-points, here written for 3d; would be double[N][kx][ky] in d=2
+    \---k : double[N][spatial_dimension] # location of the k-points
 
 ### real space index mesh
 
     \---kind="REAL_SPACE_INDEX"
     \---N :int[] # number of real space points
     \---spatial_dimension: int[] #1 for 1-d points, 2 for 2d points, 3 for 3d points
-    \---r : double[N][rx][ry][rz] # location of the real space-points, here written for 3d; would be double[N][rx][ry] in d=2
+    \---r : double[N][spatial_dimension] # location of the real space-points
 
 ## tail group
 The tail group contains the expansion of the Green's function around Matsubara frequency infinity, written as
