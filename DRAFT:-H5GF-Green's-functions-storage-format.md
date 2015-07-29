@@ -89,6 +89,7 @@ Index meshes describe simple indices (like spin or orbital indices).
     \---statistics :int[] # 0:Bosonic 1:Fermionic
     \---beta :double[] # inverse temperature
     \---positive_only :int[] # 0 if both positive and negative frequencies are stored, 1 otherwise
+    \---(points :double[N]) # location of points on the imaginary time axis
 
 This defines the grid $ \omega_n = (2n+1)\pi/\beta $ for fermions, $ \Omega_n = 2n\pi/\beta $ for bosons.
 
@@ -103,11 +104,12 @@ For bosons:  $n=0..(N-1)$ (N grid points) if only positive frequencies are store
     \---statistics :int[] # 0:Bosonic 1:Fermionic
     \---beta :double[] # inverse temperature
     \---last_point_included :int[] # 0 if the last point is at $\beta$, 1 otherwise (i.e. $\beta/N*(N-1)$)
+    \---(points :double[N]) # location of points on the imaginary time axis
 
 ### Real frequency mesh
 
     \---kind="REAL_FREQUENCY"
-    \---omega :double[N] # location of points on the real frequency axis
+    \---points :double[N] # location of points on the real frequency axis
     \---statistics :int[] # 0:Bosonic 1:Fermionic
 
 ### Legendre mesh
