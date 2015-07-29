@@ -78,6 +78,21 @@ The domain-specific mesh data comprises datasets that describe the domain on whi
 ### Index mesh
 
     \---kind="INDEX"
-    \---N:int[] # dimension
+    \---N :int[] # dimension
 
-Index meshes describe simple indices (like spin or orbital indices). E.g., `G_sigma(...)` could be stored as `G(sigma,...)`.
+Index meshes describe simple indices (like spin or orbital indices).
+
+### Matsubara frequency
+
+    \---kind="MATSUBARA"
+    \---N :int[] # max. Matsubara frequency index
+    \---statistics :int[] # 0:Bosonic 1:Fermionic
+    \---beta :double[] # inverse temperature
+    \---positive_only :int[] # 0 if both positive and negative frequencies are stored, 1 otherwise
+
+This defines the grid $ \omega_n = (2n+1)\pi/\beta $ for fermions, $ \Omega_n = 2n\pi/\beta $ for bosons.
+
+For fermions: $n=0..(N-1)$ (N grid points) if only positive frequencies are stored; $n=-N, -(N-1), .., -1, 0,..(N-1)$ (2N grid points) if both frequencies are stored. 
+
+For bosons:  $n=0..(N-1)$ (N grid points) if only positive frequencies are stored; $n=-(N-1), .., 0,..(N-1)$ (2N-1 grid points) if both frequencies are stored.
+
