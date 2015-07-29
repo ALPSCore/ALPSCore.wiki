@@ -43,7 +43,6 @@ H5GF root
 
 ## data dataset
 data is a multi-dimensional array with scalar (real or complex) values.
-(**FIXME:** *HDF5 limits datasets to 32 dimensions*)
 If the Green's function is tensor-valued (e.g., matrix-valued), it is represented as a scalar-valued Green's function with additional indices: [G1(k),G2(k)] --> G(k,i) with i=1..2.
 
 ## mesh group
