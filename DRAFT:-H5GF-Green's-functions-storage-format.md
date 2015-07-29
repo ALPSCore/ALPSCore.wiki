@@ -23,6 +23,9 @@ HDF5 files are organized into groups and datasets, summarized as objects, which 
 `<identifier>`
     An optional item with unspecified name. 
 
+`#comment`
+   A comment briefly descibing the group or dataset.
+
 # General organization
 
 H5GF defines an organization of the HDF5 file or a part thereof into groups, datasets, and attributes. The root level of the H5GF structure may coincide with the root of the HDF5 file or be an arbitrary group inside the HDF5 tree. A number of groups are defined at the H5GF root level. Several levels of subgroups will exist inside the H5GF structure.
@@ -68,4 +71,8 @@ A string (character array) uniquely identifying the domain of the mesh and the m
 ## Domain-specific mesh data
 The domain-specific mesh data comprises datasets that describe the domain on which this particular index of the green's function is defined. Examples are:  k-meshes defined in the Brillouin zone; frequency meshes defined on bosonic or fermionic Matsubara frequencies; Legendre meshes; time (real or imaginary) meshes; and index meshes (to represent tensor-valued functions).
 
-### 
+### Index mesh
+
+    \---kind="INDEX"
+    \---N:int[] # dimension
+
