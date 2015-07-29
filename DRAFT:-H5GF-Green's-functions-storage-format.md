@@ -15,7 +15,7 @@ HDF5 files are organized into groups and datasets, summarized as objects, which 
     An attribute, that relates either to a group or a dataset.
 
 `\-- data: <type>[dim1][dim2]`
-    A dataset with array dimensions dim1 by dim2 and of type <type>. The type is taken from Enumeration, Integer, Float or String and follows the HDF5 Datatype classes. If the type is not mandated by H5MD, <type> is indicated. A scalar dataspace is indicated by [].
+    A dataset with array dimensions dim1 by dim2 and of type <type>. The type is taken from Enumeration, Integer, Float or String and follows the HDF5 Datatype classes. If the type is not mandated by H5GF, <type> is indicated. A scalar dataspace is indicated by [].
 
 `(identifier)`
     An optional item.
@@ -42,10 +42,12 @@ H5GF root
     \-- tail
 
 ## data dataset
-data is a multi-dimensional array with scalar, real or complex-valued values.
+data is a multi-dimensional array with scalar (real or complex) values.
+(**FIXME:** *HDF5 limits datasets to 32 dimensions*)
+If the Green's function is tensor-valued (e.g., matrix-valued), it is represented as a scalar-valued Green's function with additional indices: [G1(k),G2(k)] --> G(k,i) with i=1..2.
 
 ## mesh group
-mesh contains the grids/meshes on which the Green's function is stored. There is one mesh per dimension of the Green's function data, stored at /mesh/1, /mesh/2, etc. The number of meshes corresponds to the number of dimensions of data. Examples for grids or meshes are detailed below.
+mesh contains the grids/meshes on which the Green's function is stored. There is one mesh per dimension of the Green's function data, stored at `/mesh/1`, `/mesh/2`, etc. The number of meshes corresponds to the number of dimensions of data; mesh `<n>` corresponds to the n-th index of the `data` dataset. Examples for grids or meshes are detailed below.
 
     \-- mesh
          \-- 1
@@ -55,9 +57,21 @@ mesh contains the grids/meshes on which the Green's function is stored. There is
 
 Every mesh is itself a group containing the following entries:
 
-    \-- kind
+    \-- kind: char[??]
+    \-- statistics: enumeration{BOSON,FERMION}[]
     \-- domain
-    \-- 
+        \-- <domain-specific dataset>
+        \-- <domain-specific dataset>
+        \-- ...
 
-## domain group
-The domain group describes the domain on which this particular index of the green's function is defined. Examples are k-meshes defined in the Brillouin zone; frequency meshes defined on bosonic or fermionic Matsubara frequencies, Legendre meshes, or time (real or imaginary) meshes.
+
+###kind
+A string (character array) uniquely identifying the domain of the mesh and the meaning of the mesh-specific datasets that define the parameters of the mesh.
+
+###statistics
+
+An enum dataset specifying boson or fermion statistics.
+
+## Domain group
+The `domain` group contains domain-specific datasets describing the domain on which this particular index of the green's function is defined. Examples are:  k-meshes defined in the Brillouin zone; frequency meshes defined on bosonic or fermionic Matsubara frequencies; Legendre meshes; time (real or imaginary) meshes; and index meshes (to represent tensor-valued functions).
+
