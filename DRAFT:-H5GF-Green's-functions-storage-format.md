@@ -46,3 +46,8 @@ data is a multi-dimensional array with scalar, real or complex-valued values.
 
 ## mesh group
 mesh contains the grids/meshes on which the Green's function is stored. There is one mesh per dimension of the Green's function data, stored at /mesh/1, /mesh/2, etc. The number of meshes corresponds to the number of dimensions of data. Examples for grids or meshes are detailed below.
+
+    \-- mesh
+         \-- 1
+         \-- 2
+         \-- 3
