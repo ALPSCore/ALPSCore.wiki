@@ -124,14 +124,14 @@ For bosons:  $n=0..(N-1)$ (N grid points) if only positive frequencies are store
     \---kind="MOMENTUM_INDEX"
     \---N :int[] # number of momentum points
     \---spatial_dimension: int[] #1 for 1-d points, 2 for 2d points, 3 for 3d points
-    \---k : double[N][spatial_dimension] # location of the k-points
+    \---points : double[N][spatial_dimension] # location of the k-points
 
 ### real space index mesh
 
     \---kind="REAL_SPACE_INDEX"
     \---N :int[] # number of real space points
     \---spatial_dimension: int[] #1 for 1-d points, 2 for 2d points, 3 for 3d points
-    \---r : double[N][spatial_dimension] # location of the real space-points
+    \---points : double[N][spatial_dimension] # location of the real space-points
 
 ### Placeholder for other meshes, define if needed
 
