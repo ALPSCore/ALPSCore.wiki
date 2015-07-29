@@ -1,5 +1,5 @@
 # Objective
-Our goal is to define a versatile Green's function format that is interoperable across different types of codes and research groups. 
+Our goal is to define a versatile Green's function format, H5GF,  that is interoperable across different types of codes and research groups.
 
 # File format
 Green's functions are structures are stored in the HDF5 file format. We recommend using [hdf5 version 2](https://www.hdfgroup.org/HDF5/doc/H5.format.html) or later.
@@ -22,3 +22,10 @@ HDF5 files are organized into groups and datasets, summarized as objects, which 
 
 `<identifier>`
     An optional item with unspecified name. 
+
+# General organization
+
+H5GF defines an organization of the HDF5 file or a part thereof into groups, datasets, and attributes. The root level of the H5GF structure may coincide with the root of the HDF5 file or be an arbitrary group inside the HDF5 tree. A number of groups are defined at the H5GF root level. Several levels of subgroups will exist inside the H5GF structure.
+
+The H5GF structure is allowed to possess non-specified groups, datasets, or attributes that contain additional information such as application-specific parameters or data structures, leaving scope for future extensions or application specific features.
+
