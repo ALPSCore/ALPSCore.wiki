@@ -105,10 +105,31 @@ For bosons:  $n=0..(N-1)$ (N grid points) if only positive frequencies are store
     \---last_point_included :int[] # 0 if the last point is at $\beta$, 1 otherwise (i.e. $\beta/N*(N-1)$)
 
 ### Real frequency mesh
+
     \---kind="REAL_FREQUENCY"
     \---omega :double[N] # location of points on the real frequency axis
     \---statistics :int[] # 0:Bosonic 1:Fermionic
 
+### Legendre mesh
+
+    \---kind="LEGENDRE"
+    \---N :int[] # number of legendre points
+    \---beta: double[] #inverse temperature
+    \---statistics :int[] # 0:Bosonic 1:Fermionic
+
+### momentum index mesh
+
+    \---kind="MOMENTUM_INDEX"
+    \---N :int[] # number of momentum points
+    \---spatial_dimension: int[] #1 for 1-d points, 2 for 2d points, 3 for 3d points
+    \---k : double[N][kx][ky][kz] # location of the k-points, here written for 3d; would be double[N][kx][ky] in d=2
+
+### real space index mesh
+
+    \---kind="REAL_SPACE_INDEX"
+    \---N :int[] # number of real space points
+    \---spatial_dimension: int[] #1 for 1-d points, 2 for 2d points, 3 for 3d points
+    \---r : double[N][rx][ry][rz] # location of the real space-points, here written for 3d; would be double[N][rx][ry] in d=2
 
 ## tail group
 The tail group contains the expansion of the Green's function around Matsubara frequency infinity, written as
