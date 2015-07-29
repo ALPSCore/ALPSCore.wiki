@@ -42,7 +42,7 @@ H5GF root
 
     \-- mesh
     \-- data
-    \-- tail
+    \-- (tail)
 
 ## data dataset
 data is a multi-dimensional array with scalar (real or complex) values.
@@ -96,3 +96,12 @@ For fermions: $n=0..(N-1)$ (N grid points) if only positive frequencies are stor
 
 For bosons:  $n=0..(N-1)$ (N grid points) if only positive frequencies are stored; $n=-(N-1), .., 0,..(N-1)$ (2N-1 grid points) if both frequencies are stored.
 
+## tail group
+The tail group contains the expansion of the Green's function around Matsubara frequency infinity, written as
+$$ G(i\omega_n) = c_0 + c_1/(i\omega_n) + c_2/(i\omega_n)^2+...$$
+\-- (tail)
+     \-- (0)
+     \-- (1)
+     \-- (2)
+     \-- (3)
+     \-- (...)
