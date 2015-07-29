@@ -49,5 +49,15 @@ mesh contains the grids/meshes on which the Green's function is stored. There is
 
     \-- mesh
          \-- 1
-         \-- 2
-         \-- 3
+         \-- (2)
+         \-- (3)
+         \-- ...
+
+Every mesh is itself a group containing the following entries:
+
+    \-- kind
+    \-- domain
+    \-- 
+
+## domain group
+The domain group describes the domain on which this particular index of the green's function is defined. Examples are k-meshes defined in the Brillouin zone; frequency meshes defined on bosonic or fermionic Matsubara frequencies, Legendre meshes, or time (real or imaginary) meshes.
