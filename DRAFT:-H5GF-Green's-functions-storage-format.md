@@ -29,3 +29,20 @@ H5GF defines an organization of the HDF5 file or a part thereof into groups, dat
 
 The H5GF structure is allowed to possess non-specified groups, datasets, or attributes that contain additional information such as application-specific parameters or data structures, leaving scope for future extensions or application specific features.
 
+#H5GF root level
+
+The root level of an H5GF structure holds a number of groups and is organized as follows:
+
+H5GF root
+ \-- kind
+ \-- data
+ \-- mesh
+ \-- tail
+ \-- (connectivity)
+ \-- (parameters)
+
+#Data group
+data is a multi-dimensional array with scalar, real or complex-valued values.
+
+#Mesh group
+The number of meshes corresponds to the number of dimensions of data. 
