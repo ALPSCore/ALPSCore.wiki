@@ -50,6 +50,7 @@ H5GF root
     \-- mesh
     \-- data
     \-- (tail)
+    \-- version
 
 ## data dataset
 data is a multi-dimensional array with scalar (real or complex) values.
@@ -184,3 +185,11 @@ For single frequency Green's functions, the tails are stored as matrices with di
 For Green's functions which are not stored in Matsubara frequencies, these coefficients describe the high frequency tails of the function transformed to Matsubara frequencies.
 
 The descriptor specifies the type of high frequency expansion. For the numerically known high frequency behavior described here, it should be "INFINITY_POLE"
+
+## version
+
+   \-- major: int[]
+   \-- minor: int[]
+   \-- reference: string
+
+Version of the hdf5 specification this data file adheres to, with minor and major version. Current minor version is 1, current major version is 0. reference contains a string pointing to the URL of this document.
