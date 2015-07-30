@@ -133,23 +133,13 @@ How about removing positive_only and replacing it with N_min (and N correspondin
 ### momentum index mesh
 
     \---kind="MOMENTUM_INDEX"
-    \---N :int[] # number of momentum points
-    \---spatial_dimension: int[] #1 for 1-d points, 2 for 2d points, 3 for 3d points
-    \---points : double[N][spatial_dimension] # location of the k-points
-<pre>
-[Q] Does momentum index mesh always stop at 2*pi? 
-[Q] spatial_dimension and N seem redundant - the shape of the points uniquely define it.
-</pre>
+    \---points : double[N][spatial_dimension] # location of the k-points, for N k-points in spatial_dimension dimensions. The entries of this matrix specify the location of the points in the Brillouin zone.
+
 
 ### real space index mesh
 
     \---kind="REAL_SPACE_INDEX"
-    \---N :int[] # number of real space points
-    \---spatial_dimension: int[] #1 for 1-d points, 2 for 2d points, 3 for 3d points
-    \---points : double[N][spatial_dimension] # location of the real space-points
-<pre>
-[Q] Same with spatial_dimension and N as above
-</pre>
+    \---points : double[N][spatial_dimension] # location of the real space points, for N real space points in spatial_dimension dimensions. The entries of this matrix specify the location of the points in the Brillouin zone.
 
 ### Placeholder for other meshes, define if needed
 
