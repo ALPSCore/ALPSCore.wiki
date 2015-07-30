@@ -200,5 +200,6 @@ The descriptor specifies the type of high frequency expansion. For the numerical
         \-- major: int[]
         \-- minor: int[]
         \-- reference: string
+        \-- originator: string
 
-Version of the hdf5 specification this data file adheres to, with minor and major version. Current minor version is 1, current major version is 0. reference contains a string pointing to the URL of this document.
+Version of the hdf5 specification this data file adheres to, with minor and major version. Current minor version is 1, current major version is 0. reference contains a string pointing to the URL of this document. Originator is a program specific string that describes the program that wrote this file.
