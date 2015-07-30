@@ -118,11 +118,9 @@ How about removing positive_only and replacing it with N_min (and N correspondin
     \---N :int[] # number of time slices
     \---statistics :int[] # 0:Bosonic 1:Fermionic
     \---beta :double[] # inverse temperature
-    \---last_point_included :int[] # 0 if the last point is at $\beta$, 1 otherwise (i.e. $\beta/N*(N-1)$)
+    \---last_point_included :int[] # 0 if the last point is at $\beta$, 1 otherwise (i.e. $\beta/N*(N-1)$)     
+    \---half_point_mesh :int[] # 0 if points are at 0, \beta/N*0.5, \beta/N*1.5, ... \beta/N*(N-0.5), \beta. 1 if points are at 0, \beta/N, 2\beta/N, ...
     \---(points :double[N]) # location of points on the imaginary time axis
-<pre>
-[Q] Triqs is (was?) using half-bins at some moment, i.e. \beta / N * (n + 0.5). Should they be allowed?
-</pre>
 
 ### Real frequency mesh
 
