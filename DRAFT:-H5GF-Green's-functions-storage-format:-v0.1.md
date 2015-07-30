@@ -154,12 +154,14 @@ If the optional parameter `points' is specified, they need to be verified upon r
 > 2. It is more human-readable and guarantees hardcoded mapping between physical points and data in the file and not in the code (without converters from codes that may suffer from human error). The data is directly plottable - important for benchmarks.  
 
 > Therefore the grid might look like
+```
 grid
- \---(points)
- \---kind 
- \---(label)
- \---&lt;domain-specific property1> : statistics, beta, ...
- \---&lt;domain-specific property2> : statistics, beta, ...
+     \---(points)
+     \---kind 
+     \---(label)
+     \---<domain-specific property1> : statistics, beta, ...
+     \---<domain-specific property2> : statistics, beta, ...
+```
 
 > For defined kind - the domain specific attributes should primarily be used for reading and writing. 
 Main cons : redundancy for some grids, for example the Matsubara one. 
