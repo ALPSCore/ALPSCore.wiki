@@ -196,4 +196,5 @@ The descriptor specifies the type of high frequency expansion. For the numerical
 Version of the hdf5 specification this data file adheres to, with minor and major version. Current minor version is 1, current major version is 0. reference contains a string pointing to the URL of this document. Originator is a program specific string that describes the program that wrote this file.
 
 # Future extensions
-Future versions of this document may introduce new meshes and tail formats. Existing meshes and tail formats will only be changed at each major release version.
+Future versions of this document may introduce new meshes and tail formats. Existing meshes and tail formats will only be changed at each major release version. 
+Backward compatibility is maintained between minor versions. 
