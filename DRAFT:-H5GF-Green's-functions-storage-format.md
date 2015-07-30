@@ -184,8 +184,3 @@ For single frequency Green's functions, the tails are stored as matrices with di
 For Green's functions which are not stored in Matsubara frequencies, these coefficients describe the high frequency tails of the function transformed to Matsubara frequencies.
 
 The descriptor specifies the type of high frequency expansion. For the numerically known high frequency behavior described here, it should be "INFINITY_POLE"
-
-<pre>
-[Q] Technically, tails are properties of the Matsubara GFs only. Is tail indended to be a general extrapolation tool? I.e. for g(\tau) is should be fixed to zero, but for G(k,w) it is some complicated function of w,k.
-[Q] Is tail information domain specific? If the second applies - how about naming it 'extrapolation'? 
-</pre>
