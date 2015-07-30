@@ -188,8 +188,9 @@ The descriptor specifies the type of high frequency expansion. For the numerical
 
 ## version
 
-    \-- major: int[]
-    \-- minor: int[]
-    \-- reference: string
+    \-- version
+        \-- major: int[]
+        \-- minor: int[]
+        \-- reference: string
 
 Version of the hdf5 specification this data file adheres to, with minor and major version. Current minor version is 1, current major version is 0. reference contains a string pointing to the URL of this document.
