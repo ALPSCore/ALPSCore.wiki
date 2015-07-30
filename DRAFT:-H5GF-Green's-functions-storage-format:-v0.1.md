@@ -1,14 +1,5 @@
 # Objective
-Our goal is to define a versatile Green's function format, H5GF,  that is interoperable across different types of codes and research groups. It is defining the minimum information needed for specifying Green's functions.
-
-
->[Q] What goals are planned to achive with implementation of this format? Is it, for example, providing interoperability between existing computational codes? 
-
-> What is the relative importance of portability of the data (minimum information stored), cleanliness of human reading, easy accessibility by script parsers (i.e. non-C++ access), simplicity for a coder, minimization of possible errors?
-
-> [Q] Stricter specification - is the format designed for a specific set of objects (Equilibrium GF and vertex functions on a fixed set of grids)? Or it should serve as a base for future extensions - non-equilibrium GF, objects on custom grids?
-
-> [Q] Does the format intended to be applied to non-GF objects, for example spin-structure factors or Fermi-surfaces, which have similar structure, but don't have tails? 
+Our goal is to define a versatile Green's function format, H5GF,  that is portable and interoperable across different types of codes, algorithms, and research groups. It should be applicable to most types of correlation functions, and extendable in future versions. 
 
 # File format
 Green's functions are structures are stored in the HDF5 file format. We recommend using [hdf5 version 2](https://www.hdfgroup.org/HDF5/doc/H5.format.html) or later.
