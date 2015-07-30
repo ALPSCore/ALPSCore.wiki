@@ -88,10 +88,6 @@ The domain-specific mesh data comprises datasets that describe the domain on whi
 
 Index meshes describe simple indices (like spin or orbital indices).
 
-<pre>
-[Q] Does this assume a mesh [0,..,N-1] ?
-</pre>
-
 ### Matsubara frequency mesh
 
     \---kind="MATSUBARA"
@@ -126,10 +122,6 @@ How about removing positive_only and replacing it with N_min (and N correspondin
 
     \---kind="REAL_FREQUENCY"
     \---points :double[N] # location of points on the real frequency axis
-    \---statistics :int[] # 0:Bosonic 1:Fermionic
-<pre>
-[Q] Remove statistics here? Strictly speaking real-frequency data does not know about statistics.
-</pre>
 
 ### Legendre mesh
 
