@@ -72,11 +72,6 @@ Every mesh is itself a group containing the following entries:
     \-- <domain-specific dataset>
     \-- ...
 
-<pre>
-[Q] Are meshes without kind allowed? I.e. meshes without domain information? Or should be there be a kind called 'undefined'?
-[Q] Should (points) be used as an optional dataset for all meshes (as strictly speaking it's not domain-specific)? (it's repeated in kmesh, omega grid and Matsubara) 
-</pre>
-
 ###kind
 A string (character array) uniquely identifying the domain of the mesh and the meaning of the mesh-specific datasets that define the parameters of the mesh.
 
