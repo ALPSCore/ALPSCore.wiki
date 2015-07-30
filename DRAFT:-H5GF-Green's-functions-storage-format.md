@@ -107,10 +107,13 @@ For fermions: $n=0..(N-1)$ (N grid points) if only positive frequencies are stor
 
 For bosons:  $n=0..(N-1)$ (N grid points) if only positive frequencies are stored; $n=-(N-1), .., 0,..(N-1)$ (2N-1 grid points) if both frequencies are stored.
 
-<pre>
-[Q] There seem to be a number of conditionals  - this is error-susceptible for future implementations.
+If the optional parameter `points' is specified, they need to be verified upon reading.
+
+> Suggestion: split this mesh into for disjoint meshes, one for fermions, one for bosons, each for specifying both positive and negative or only positive frequencies.
+
+
+> Andrey: [Q] There seem to be a number of conditionals  - this is error-susceptible for future implementations.
 How about removing positive_only and replacing it with N_min (and N correspondingly with N_max), and defining grid as [N_min, N_max)? This would simplify conventions.
-</pre>
 
 ### Imaginary time mesh
 
@@ -121,6 +124,8 @@ How about removing positive_only and replacing it with N_min (and N correspondin
     \---last_point_included :int[] # 0 if the last point is at $\beta$, 1 otherwise (i.e. $\beta/N*(N-1)$)     
     \---half_point_mesh :int[] # 0 if points are at 0, \beta/N*0.5, \beta/N*1.5, ... \beta/N*(N-0.5), \beta. 1 if points are at 0, \beta/N, 2\beta/N, ...
     \---(points :double[N]) # location of points on the imaginary time axis
+
+If the optional parameter `points' is specified, they need to be verified upon reading.
 
 ### Real frequency mesh
 
