@@ -1,5 +1,5 @@
 # Objective
-Our goal is to define a versatile Green's function format, H5GF,  that is interoperable across different types of codes and research groups.
+Our goal is to define a versatile Green's function format, H5GF,  that is interoperable across different types of codes and research groups. 
 
 # File format
 Green's functions are structures are stored in the HDF5 file format. We recommend using [hdf5 version 2](https://www.hdfgroup.org/HDF5/doc/H5.format.html) or later.
@@ -31,6 +31,13 @@ HDF5 files are organized into groups and datasets, summarized as objects, which 
 H5GF defines an organization of the HDF5 file or a part thereof into groups, datasets, and attributes. The root level of the H5GF structure may coincide with the root of the HDF5 file or be an arbitrary group inside the HDF5 tree. A number of groups are defined at the H5GF root level. Several levels of subgroups will exist inside the H5GF structure.
 
 The H5GF structure is allowed to possess non-specified groups, datasets, or attributes that contain additional information such as application-specific parameters or data structures, leaving scope for future extensions or application specific features.
+
+<pre>
+[Q] What goals are planned to achive with implementation of this format? Is it, for example, providing interoperability between existing computational codes? 
+What is the relative importance of portability of the data (minimum information stored), cleanliness of human reading, easy accessibility by script parsers (i.e. non-C++ access), simplicity for a coder, minimization of possible errors?
+[Q] Stricter specification - is the format designed for a specific set of objects (Equilibrium GF and vertex functions on a fixed set of grids)? Or it should serve as a base for future extensions - non-equilibrium GF, objects on custom grids?
+[Q] Does the format intended to be applied to non-GF objects, for example spin-structure factors or Fermi-surfaces, which have similar structure, but don't have tails? 
+</pre>
 
 #H5GF file entries description
 
@@ -65,6 +72,10 @@ Every mesh is itself a group containing the following entries:
     \-- <domain-specific dataset>
     \-- ...
 
+<pre>
+[Q] Are meshes without kind allowed? I.e. meshes without domain information? Or should be there be a kind called 'undefined'?
+[Q] Should (points) be used as an optional dataset for all meshes (as strictly speaking it's not domain-specific)? (it's repeated in kmesh, omega grid and Matsubara) 
+</pre>
 
 ###kind
 A string (character array) uniquely identifying the domain of the mesh and the meaning of the mesh-specific datasets that define the parameters of the mesh.
@@ -82,6 +93,10 @@ The domain-specific mesh data comprises datasets that describe the domain on whi
 
 Index meshes describe simple indices (like spin or orbital indices).
 
+<pre>
+[Q] Does this assume a mesh [0,..,N-1] ?
+</pre>
+
 ### Matsubara frequency mesh
 
     \---kind="MATSUBARA"
@@ -97,6 +112,11 @@ For fermions: $n=0..(N-1)$ (N grid points) if only positive frequencies are stor
 
 For bosons:  $n=0..(N-1)$ (N grid points) if only positive frequencies are stored; $n=-(N-1), .., 0,..(N-1)$ (2N-1 grid points) if both frequencies are stored.
 
+<pre>
+[Q] There seem to be a number of conditionals  - this is error-susceptible for future implementations.
+How about removing positive_only and replacing it with N_min (and N correspondingly with N_max), and defining grid as [N_min, N_max)? This would simplify conventions.
+</pre>
+
 ### Imaginary time mesh
 
     \---kind="IMAGINARY_TIME"
@@ -105,12 +125,18 @@ For bosons:  $n=0..(N-1)$ (N grid points) if only positive frequencies are store
     \---beta :double[] # inverse temperature
     \---last_point_included :int[] # 0 if the last point is at $\beta$, 1 otherwise (i.e. $\beta/N*(N-1)$)
     \---(points :double[N]) # location of points on the imaginary time axis
+<pre>
+[Q] Triqs is (was?) using half-bins at some moment, i.e. \beta / N * (n + 0.5). Should they be allowed?
+</pre>
 
 ### Real frequency mesh
 
     \---kind="REAL_FREQUENCY"
     \---points :double[N] # location of points on the real frequency axis
     \---statistics :int[] # 0:Bosonic 1:Fermionic
+<pre>
+[Q] Remove statistics here? Strictly speaking real-frequency data does not know about statistics.
+</pre>
 
 ### Legendre mesh
 
@@ -125,6 +151,10 @@ For bosons:  $n=0..(N-1)$ (N grid points) if only positive frequencies are store
     \---N :int[] # number of momentum points
     \---spatial_dimension: int[] #1 for 1-d points, 2 for 2d points, 3 for 3d points
     \---points : double[N][spatial_dimension] # location of the k-points
+<pre>
+[Q] Does momentum index mesh always stop at 2*pi? 
+[Q] spatial_dimension and N seem redundant - the shape of the points uniquely define it.
+</pre>
 
 ### real space index mesh
 
@@ -132,6 +162,9 @@ For bosons:  $n=0..(N-1)$ (N grid points) if only positive frequencies are store
     \---N :int[] # number of real space points
     \---spatial_dimension: int[] #1 for 1-d points, 2 for 2d points, 3 for 3d points
     \---points : double[N][spatial_dimension] # location of the real space-points
+<pre>
+[Q] Same with spatial_dimension and N as above
+</pre>
 
 ### Placeholder for other meshes, define if needed
 
@@ -139,6 +172,25 @@ For bosons:  $n=0..(N-1)$ (N grid points) if only positive frequencies are store
  2. Non-equidistant imaginary time meshes
  3. Power meshes
 
+<pre>
+// Andrey
+I would like to strongly advocate to dump points in the grids. The pros : 
+1. It will reduce the dependency on domain specific parameters. Real world example : TRIQS had 'half-bin' grids in some version of the library (with a corresponding flag), but dropped them at some point. The old data therefore could not be loaded/saved with manually writing a conversion operator. So this will guarantee the compatibility of future versions of the format with the very first one (5 years down the road we won't need to look at how the specific parameter was defined if our goal is just to compare with the data).
+
+2. It is more human-readable and guarantees hardcoded mapping between physical points and data in the file and not in the code (without converters from codes that may suffer from human error). The data is directly plottable - important for benchmarks.
+
+Therefore the grid might look like
+grid
+ \---points
+ \---kind 
+ \---(label)
+ \---&lt;domain-specific attribute1> : statistics, beta, ...
+ \---&lt;domain-specific attribute2> : statistics, beta, ...
+
+For defined kind - the domain specific attributes should primarily be used for reading and writing. If an attribute is not found during reading - then fallback to loading the points can be used. 
+
+Main cons : redundancy for some grids, for example the Matsubara one. 
+</pre>
 
 ## tail group
 The tail group contains the expansion of the Green's function around Matsubara frequency infinity, written as
@@ -157,3 +209,8 @@ For single frequency Green's functions, the tails are stored as matrices with di
 For Green's functions which are not stored in Matsubara frequencies, these coefficients describe the high frequency tails of the function transformed to Matsubara frequencies.
 
 The descriptor specifies the type of high frequency expansion. For the numerically known high frequency behavior described here, it should be "INFINITY_POLE"
+
+<pre>
+[Q] Technically, tails are properties of the Matsubara GFs only. Is tail indended to be a general extrapolation tool? I.e. for g(\tau) is should be fixed to zero, but for G(k,w) it is some complicated function of w,k.
+[Q] Is tail information domain specific? If the second applies - how about naming it 'extrapolation'? 
+</pre>
