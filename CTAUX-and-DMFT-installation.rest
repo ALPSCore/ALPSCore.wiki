@@ -1,11 +1,19 @@
 CTAUX Installation instructions
 =========================
 
+#. Prerequisite: ``FFTW3`` ::
+
+     export FFTW3_DIR=/where/FFTW3/installed
+
+#. Prerequisite: ``NFFT`` ::
+
+     export NFFT3_DIR=/where/NFFT3/installed
+
 #. Prerequisite: ``ALPSCore`` ::
 
     export ALPSCore_DIR=/where/ALPSCore/installed
 
-#. Prerequisite: ``DMFT`` ::
+#. Prerequisite: ``DMFT`` (see below) ::
 
     export DMFT_DIR=/where/DMFT/source
     dmft_build=/where/DMFT/built
