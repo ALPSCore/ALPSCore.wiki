@@ -92,7 +92,7 @@ The ALPSCore library uses CMake as its build system.
 
     with njobs the number of parallel jobs to run the compilation in parallel.
 
-*FIXME*: More advanced options must be described:
+   *FIXME*: More advanced options must be described:
    + Location of HDF5: using HDF5_DIR environment
    + Location of Boost: using Boost_DIR environment
    + Avoiding picking up the wrong Boost
