@@ -1,11 +1,13 @@
 CTAUX Installation instructions
 =========================
 
-#. Prerequisite: ``FFTW3`` ::
+#. Prerequisite: ``FFTW3`` (if you are working on a cluster, it is likely installed by your system administrator) ::
 
      export FFTW3_DIR=/where/FFTW3/installed
 
-#. Prerequisite: ``NFFT`` ::
+#. Prerequisite: ``NFFT`` 
+
+   (download and install it from <https://www-user.tu-chemnitz.de/~potts/nfft/download.php> ; `version 3.3.0 <https://www-user.tu-chemnitz.de/~potts/nfft/download/nfft-3.3.0.tar.gz>`_ is known to work) ::
 
      export NFFT3_DIR=/where/NFFT3/installed
 
