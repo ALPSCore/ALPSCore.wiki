@@ -93,6 +93,7 @@ The ALPSCore library uses CMake as its build system.
     with njobs the number of parallel jobs to run the compilation in parallel.
 
    The CMake variables (settable via -Dvariable=value) that affect the build are:
+
    | Variable | Default value | Comment |
    | -------- |:-------------:| ------- |
    | `CMAKE_CXX_COMPILER`    | (system default) | Path to C++ compiler executable. Can be set only once. |
@@ -108,6 +109,7 @@ The ALPSCore library uses CMake as its build system.
    | `ALPS_BUILD_STATIC`     | `OFF`       | Build ALPSCore as static libraries. Mutually exclusive with `ALPS_BUILD_SHARED=ON`. |
 
     Also, the build is affected by the following environment variables:
+
     | Variable   | Comment | 
     | --------   | ------- |
     | CXX        | Path to C++ compiler executable. Can be set only once. |
