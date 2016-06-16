@@ -82,7 +82,7 @@ The ALPSCore library uses CMake as its build system.
      b. To point CMake to the correct location of HDF5 library, set environment variable 
         `HDF5_ROOT=/path/to/hdf5` prior to CMake invocation.
 
-   For more information, see [CMake and environment variables affecting ALPSCore build.](CMake-and-environment-variables-affecting-ALPSCore-build.)
+   For more information, see [CMake and environment variables affecting ALPSCore build](CMake-and-environment-variables-affecting-ALPSCore-build).
 
 1. Once the build tree successfully generated, perform the build:
 
