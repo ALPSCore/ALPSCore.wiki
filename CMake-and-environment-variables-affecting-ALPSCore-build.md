@@ -6,7 +6,6 @@ The CMake variables (settable via `-D`_variable_`=`_value_) that affect the buil
 | `CMAKE_INSTALL_PREFIX`  | `/usr/local`   | ALPSCore target install directory. |
 | `CMAKE_BUILD_TYPE`      |                | Specifies build type; set to `Release` to maximize performance. |
 | `BOOST_ROOT`            |                | Boost install directory. Set if CMake fails to find Boost. |
-| `HDF5_ROOT`            |                | HDF5 install directory. Set if CMake fails to find HDF5. |
 | `Boost_NO_SYSTEM_PATHS` | `false`        | Disable search in default system directories. Set if the wrong version of Boost is found. |
 | `Boost_NO_BOOST_CMAKE`  | `false`     | Disable search for Boost CMake file. Set if the wrong version of Boost is found. |
 | `Documentation`         | `ON`        | Build ALPSCore developer’s documentation. |
