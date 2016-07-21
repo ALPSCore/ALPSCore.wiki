@@ -11,8 +11,7 @@ The CMake variables (settable via `-D`_variable_`=`_value_) that affect the buil
 | `Documentation`         | `ON`        | Build ALPSCore developer’s documentation. |
 | `ENABLE_MPI`            | `ON`        | Enable MPI build.
 | `Testing`               | `ON`        | Build unit tests (recommended). |
-| `ALPS_BUILD_SHARED`     | `ON`        | Build ALPSCore as shared libraries. Mutually exclusive with `ALPS_BUILD_STATIC=ON`. |
-| `ALPS_BUILD_STATIC`     | `OFF`       | Build ALPSCore as static libraries. Mutually exclusive with `ALPS_BUILD_SHARED=ON`. |
+| `ALPS_BUILD_TYPE`     | `dynamic`        | Can be `dynamic` or `static`: Build ALPSCore as dynamic (a.k.a. "shared") or as static libraries, respectively.|
 
 
 
