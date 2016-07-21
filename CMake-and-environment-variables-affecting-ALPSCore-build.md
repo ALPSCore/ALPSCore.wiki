@@ -6,11 +6,11 @@ The CMake variables (settable via `-D`_variable_`=`_value_) that affect the buil
 | `CMAKE_INSTALL_PREFIX`  | `/usr/local`   | ALPSCore target install directory. |
 | `CMAKE_BUILD_TYPE`      |                | Specifies build type; set to `Release` to maximize performance. |
 | `BOOST_ROOT`            |                | Boost install directory. Set if CMake fails to find Boost. |
-| `Boost_NO_SYSTEM_PATHS` | `false`        | Disable search in default system directories. Set if the wrong version of Boost is found. |
-| `Boost_NO_BOOST_CMAKE`  | `false`     | Disable search for Boost CMake file. Set if the wrong version of Boost is found. |
-| `Documentation`         | `ON`        | Build ALPSCore developer’s documentation. |
-| `ENABLE_MPI`            | `ON`        | Enable MPI build.
-| `Testing`               | `ON`        | Build unit tests (recommended). |
+| `Boost_NO_SYSTEM_PATHS` | `false`        | Set to `true` to disable search in default system directories, if the wrong version of Boost is found. |
+| `Boost_NO_BOOST_CMAKE`  | `false`     | Set to `true` to disable search for Boost CMake file, if the wrong version of Boost is found. |
+| `Documentation`         | `ON`        | Build ALPSCore developer’s documentation (`OFF` to not build). |
+| `ENABLE_MPI`            | `ON`        | Enable MPI build (`OFF` to disable).
+| `Testing`               | `ON`        | Build unit tests &mdash; recommended! (Set to `OFF` to skip building tests). |
 | `ALPS_BUILD_TYPE`     | `dynamic`        | Can be `dynamic` or `static`: Build ALPSCore as dynamic (a.k.a. "shared") or as static libraries, respectively.|
 
 
