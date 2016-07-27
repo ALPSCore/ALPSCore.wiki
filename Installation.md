@@ -14,7 +14,7 @@
 To install ALPSCore, the following is needed:
 
 1. C++ compiler: g++ >= 4.2 OR Intel >= 10.0 OR Clang >= 3.2
-1. CMake >= 2.8.12
+1. CMake >= 2.8.12 (NOTE: Cmake 3.6.0 on Mac has a [known problem](Known-problems-and-workarounds))
 1. HDF5 library >=1.8
 1. Boost >= 1.54.0
 
