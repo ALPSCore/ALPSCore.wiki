@@ -11,15 +11,15 @@ The [continuous](http://en.wikipedia.org/wiki/Continuous_integration) [build](ht
 In the event that Jenkins is misbehaving, and before calling support, it may be useful to try to restart it by following this [link](https://alpscore.ci.cloudbees.com/restart)
 
 ## Build environments and dependencies
-Currently Cloudbees offers two images for the environment to build jobs: fedora and osx. Dependencies like boost and openmpi are built, tarred up and stored in the [webdav repositories on Cloudbees](https://forge.cloudbees.com/a/alpscore). The Linux dependencies are stored on the private repository, as it available as a mounted directory on the Linux systems under /private/alpscore. The OSX dependencies are available in the release repository (the private repository is not mounted) and accessed through unauthenticated wget. Dependencies are untarred in the $HOME directory, and suitable environment variable are set for the master build script to use them.
+Cloudbees offers fedora images to build jobs (osx images seems to be not available any more). The Linux dependencies are stored on the private repository, as it available as a mounted directory on the Linux systems under /private/alpscore. 
 
-[A number of jobs](https://alpscore.ci.cloudbees.com/view/Dependencies/) are already setup for the Fedora dependency build. They typically wget the source tarball, build locally, and tar up. The upload step to webdav must be done manually.
+[A number of jobs](https://alpscore.ci.cloudbees.com/view/Dependencies/) are setup for the Fedora dependency build. They typically wget the source tarball, build locally, and tar up. The upload step to webdav must be done manually.
 
 ## Unit test report
 [Google test is configured](http://schneide.wordpress.com/2014/01/27/integrating-googletest-in-cmake-projects-and-jenkins/) to generate xml output for the tests. Jenkins is configured to expect those files to match $repo-root/build.tmp/$modulename/test/$testname.xml. To modify the setup, open the Job, click Configure on the left, go the post-action task, Publish JUnit test result report, Test report XMLs.
 
 ## Mac jobs
-By default, jobs will run on fedora. To run a job on OSX, when configuring the job, check "Restrict where this project can be run" and put "osx" as a label.
+By default, jobs will run on fedora. To run a job on OSX we set up an on-premises executor to run on one of our local Mac OS X machines.
 
 ## Master build script
 The main jobs are supposed to only do two things:
