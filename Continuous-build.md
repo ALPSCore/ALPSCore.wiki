@@ -5,7 +5,7 @@ The [continuous](http://en.wikipedia.org/wiki/Continuous_integration) [build](ht
 [Cloudbees](http://www.cloudbees.com/) is a commercial company that hosts development infrastructure in the cloud. ALPSCore has a Premium FOSS account there, which includes 5000 hour of build time per month.
 
 ## Jenkins
-[Jenkins](http://jenkins-ci.org/) is an open source build server, which can schedule build jobs, run tests and keep the build history. [Our instance of Jenkins](https://alpscore.ci.cloudbees.com/) is hosted at Cloudbees (we are the main developers of Jenkins).
+[Jenkins](http://jenkins-ci.org/) is an open source build server, which can schedule build jobs, run tests and keep the build history. [Our instance of Jenkins](https://alpscore.ci.cloudbees.com/) is hosted at Cloudbees (one of the main contributors to development of Jenkins).
 
 ## Restart Jenkins
 In the event that Jenkins is misbehaving, and before calling support, it may be useful to try to restart it by following this [link](https://alpscore.ci.cloudbees.com/restart)
