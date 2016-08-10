@@ -1,3 +1,0 @@
-MOVED TO ITS OWN REPO
-
-https://github.com/ALPSCore/H5GF.git
