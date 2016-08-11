@@ -16,6 +16,8 @@ A typical simulation will rely on linking the simulation code to the libraries. 
 
 1. Compile the code using 
        
-        $ cmake .
+        $ mkdir build
+        $ cd build
+        $ cmake ..
        
-   Note: cmake recommends that you do not build in source. You can do that with  `mkdir build; cd build ; cmake ..`
+   Note: Although you could build the code in the same directory as your source resides (by simply typing `cmake .` in the source directory), it is not the recommended way, according to [CMake best practices](https://cmake.org/Wiki/CMake_FAQ#Out-of-source_build_trees).
