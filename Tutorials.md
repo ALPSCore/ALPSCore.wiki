@@ -8,7 +8,3 @@ The tutorials are aimed to showcase the different functionality of ALPSCore. We 
 * **[[How to create a simulation|Tutorial: mc]]** - Simple examples to show how to write a simulation and collect data.
 * **[[How to link to ALPSCore|Tutorial: link]]** - How to set your environment to propertly use ALPSCore.
 
-## further tutorial ideas
-
-1. Using MPI to run simulations.
-1. Using hdf5 module to save/load objects of user-defined classes (e.g., matrices).
