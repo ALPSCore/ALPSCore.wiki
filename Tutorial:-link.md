@@ -1,4 +1,4 @@
-# How to link a program to ALPS
+# How to link a program to ALPSCore
 
 A typical simulation will rely on linking the simulation code to the libraries. This tutorial shows how to do this in the most simple case.
 
