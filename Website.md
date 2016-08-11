@@ -8,7 +8,7 @@ The setup is a standard [github pages setup](https://help.github.com/articles/wh
 
 ## Domain
 The website is setup to be available under [http://alpscore.org](http://alpscore.org) and [http://www.alpscore.org](http://www.alpscore.org) according to the [standard instruction](https://help.github.com/articles/setting-up-a-custom-domain-with-github-pages). It boils down to two things:
-* Add the CNAME under the DNS records in the domain registrar (namecheap in our case)
+* Add the CNAME under the DNS records in the domain registrar ([namecheap](https://www.namecheap.com/) in our case)
 * Add a CNAME file in the repository
 
 ## Bootstrap
