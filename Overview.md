@@ -2,7 +2,7 @@
 
 Our library is intended to be used by two communities: directly by computational physicists who develop their own computer codes, and indirectly by users who use applications based on the library. There are a number of challenges that such a scientific developer faces:
 
-### Framework/boilerplate code
+### Challenge: Framework/boilerplate code
 A typical computational physics program (for example, a Monte Carlo
 simulation code) contains parts that have little to do with the
 scientific problem that the simulation strives to get insight
@@ -16,7 +16,7 @@ at hand and is therefore given less attention. As the auxiliary code
 is not necessarily trivial, redeveloping it from scratch results in
 unnecessary duplication of effort, and the code quality suffers.
 
-### Code reuse problem
+### Challenge: Code reuse problem
 
 For the same reasons, the code often
 lacks proper modularization: parts of the code are not properly
@@ -26,7 +26,7 @@ resulting lack of interoperabiltiy hinders the exchange of the
 developed code with other research groups and results in further
 unnecessary duplication of effort. 
 
-### Process management
+### Challenge: Process management
 
 As the code grows, it becomes even
 more difficult to manage and document. The lack of modularity and
@@ -35,7 +35,7 @@ primary developers group to contribute to the project. A possibility
 of unintentional disruption of code functionality by introducing
 changes effectively discourages implementing new features.
 
-### High performance computing requirements
+### Challenge: High performance computing requirements
 
 Although
 programming in a high-level language (such as Python) may help in
