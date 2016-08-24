@@ -71,7 +71,7 @@ The ALPSCore library uses CMake as its build system.
         $ cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/where/to/install/ALPSCore
    You can also have a look at the [build.jenkins.sh](https://github.com/ALPSCore/ALPSCore/blob/master/common/build/build.jenkins.sh) file in the directory [common/build](https://github.com/ALPSCore/ALPSCore/tree/master/common/build). This outlines some of the common options used by our automatic build system.
 
-   Troubleshooting:
+   **Troubleshooting**:
 
      a. If your build generation seems to pick up the wrong Boost library,
         the following may help: 
@@ -83,7 +83,17 @@ The ALPSCore library uses CMake as its build system.
      b. To point CMake to the correct location of HDF5 library, set environment variable 
         `HDF5_ROOT=/path/to/hdf5` prior to CMake invocation.
 
-     c. See also a page listing [known problems](Known-problems-and-workarounds).
+     c. If your CMake run fails with a message `In source builds are disabled.  Please use a separate build directory`, first make sure that you are *not* indeed attempting to build in the source directory. The error may be a lasting effect of a previous attempt at an in-source build, see [CMake FAQ](https://cmake.org/Wiki/CMake_FAQ#I_run_an_out-of-source_build_but_CMake_generates_in-source_anyway._Why.3F).
+
+     You should remove CMake-generated files from the source directory and redo the build. For example, this way (from the build directory):
+     
+     ```
+     $ mv ../CMakeLists.txt ../save_CMakeLists.txt
+     $ rm -rf ../CMake*
+     $ mv ../save_CMakeLists.txt ../CMakeLists.txt
+     ```
+
+     d. See also a page listing [known problems](Known-problems-and-workarounds).
 
    For more information, see [CMake and environment variables affecting ALPSCore build](CMake-and-environment-variables-affecting-ALPSCore-build).
 
