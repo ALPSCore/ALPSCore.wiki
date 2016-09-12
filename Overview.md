@@ -9,26 +9,26 @@ scientific problem that the simulation strives to get insight
 into. Those parts form the necessary framework for running the
 simulation, and are responsible for various auxiliary tasks such as
 reading the parameters of the simulation or saving intermediate and
-final results. Auxiliary "boilerplate" code often recurs with little
-or no changes from application to application. Writing the auxiliary
-code is often considered secondary to solving the scientific problem
-at hand and is therefore given less attention. As the auxiliary code
-is not necessarily trivial, redeveloping it from scratch results in
-unnecessary duplication of effort, and the code quality suffers.
+final results. Auxiliary "boilerplate" code is often imported with little
+or no changes from application to application. As writing the auxiliary
+code is secondary to solving the scientific problem
+at hand, it is therefore given less attention. However, the auxiliary code
+is not necessarily trivial and redeveloping it from scratch results in
+unnecessary duplication of effort and reduced code quality.
 
 ### Challenge: Code reuse problem
 
-For the same reasons, the code often
-lacks proper modularization: parts of the code are not properly
-separated by well-defined interfaces, and the developed scientific
-code is often buried deep inside the boilerplate/framework. The
-resulting lack of interoperabiltiy hinders the exchange of the
-developed code with other research groups and results in further
+For the same reasons, physics code often
+lacks modularization: parts of the code are not properly
+separated by well-defined interfaces, and the scientific
+code is buried deep inside the boilerplate/framework. The
+resulting lack of interoperability hinders the exchange of 
+code with other research groups and results in further
 unnecessary duplication of effort. 
 
 ### Challenge: Process management
 
-As the code grows, it becomes even
+As codes grow, they become progressively
 more difficult to manage and document. The lack of modularity and
 documentation makes it hard for researchers outside the
 primary developers group to contribute to the project. A possibility
@@ -43,7 +43,7 @@ solving the framework/boilerplate code problem, the use of a
 high-level language is often problematic. Computational physics
 algorithms are complex, and the computational kernels implementing
 them are resource-demanding and in most of the cases must make use of
-multi-node and multi-core capabilities of contemporary HPC
+multi-node and multi-core capabilities of contemporary HPC (High Performance Computing)
 hardware. The high-performance requirements necessitate implementation
 of the kernels in a lower-level language, such as C++, and utilizing
 MPI and OpenMP parallel programming techniques. The task of including
@@ -54,14 +54,14 @@ framework, although technically feasible, is far from being trivial.
 
 The purpose of the ALPS core libraries is to reduce the user's
 time and effort to develop and test complex scientific applications.
-The project addresses the above-mentioned challenges by providing
+This project addresses the above-mentioned challenges by providing
 reusable and widely-used, high-performance, well-documented software
 building blocks with open architecture. To facilitate reuse, the
 library utilizes high level of abstraction without compromising
 performance. To encourage reuse and contributions, the library strives
 to maintain current user-level and [developer-level documentation](https://alpscore.ci.cloudbees.com/job/alpscore_fedora17_doc-only/ALPSCore_reference/), easy
 [installation procedure](Installation), as well as a short development cycle with
-near-immediate bugfixes and [frequent releases](https://github.com/ALPSCore/ALPSCore/releases). The manageability
+rapid bugfixes and [frequent releases](https://github.com/ALPSCore/ALPSCore/releases). The manageability
 requirements are addressed via documented code, modular structure, and
 [extensive testing](https://alpscore.ci.cloudbees.com/). The project is open to [contributions](http://alpscore.org/#developer) in the form of
 [bug reports](https://github.com/ALPSCore/ALPSCore/issues), [feature requests](https://github.com/ALPSCore/ALPSCore/issues), and code.
