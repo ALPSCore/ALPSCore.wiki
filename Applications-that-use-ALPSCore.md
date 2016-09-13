@@ -1,0 +1,8 @@
+This page will (we hope!) get expanded as the time goes.
+
+1. Andrey E. Antipov, James P.F. LeBlanc, Emanuel Gull, "Opendf - An Implementation of the Dual Fermion Method for Strongly Correlated Systems", Physics Procedia, Volume 68, 2015, Pages 43-51, ISSN 1875-3892, http://dx.doi.org/10.1016/j.phpro.2015.07.107.
+
+    > Abstract: The dual fermion method is a multiscale approach for solving lattice problems of interacting strongly correlated systems. In this paper, we present the opendfcode, an open-source implementation of the dual fermion method applicable to fermionic single- orbital lattice models in dimensions D = 1, 2, 3 and 4. The method is built on a dynamical mean field starting point, which neglects all local correlations, and perturbatively adds spatial correlations. Our code is distributed as an open-source package under the GNU public license version 2.
+
+1. Ryan Levy, J.P.F. LeBlanc, Emanuel Gull "Implementation of the Maximum Entropy Method for Analytic Continuation", 	[arXiv:1606.00368](http://arxiv.org/abs/1606.00368)
+    >We present Maxent, a tool for performing analytic continuation of spectral functions using the maximum entropy method. The code operates on discrete imaginary axis datasets (values with uncertainties) and transforms this input to the real axis. The code works for imaginary time and Matsubara frequency data and implements the 'Legendre' representation of finite temperature Green's functions. It implements a variety of kernels, default models, and grids for continuing bosonic, fermionic, anomalous, and other data. Our implementation is licensed under GPLv2 and extensively documented. This paper shows the use of the programs in detail.

@@ -1,1 +1,0 @@
-TODO: provide overview and references to the physics
