@@ -3,6 +3,6 @@
 * [[Tutorials]]
 * [[Installation]]
 * [[Developer | Developer guidelines]]
-* [[Physics]]
+* [[Applications that use ALPSCore]]
 * [[People]]
 * [[Institutions]]
