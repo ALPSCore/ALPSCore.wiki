@@ -4,7 +4,7 @@ The CMake variables (settable via `-D`_variable_`=`_value_) that affect the buil
 | -------- |:-------------:| ------- |
 | `CMAKE_CXX_COMPILER`    | (system default) | Path to C++ compiler executable. Clear the build directory and rerun CMake if you changed this. |
 | `CMAKE_INSTALL_PREFIX`  | `/usr/local`   | ALPSCore target install directory. |
-| `CMAKE_BUILD_TYPE`      |  `RelWithDebInfo` | Specifies build type; set to `Release` to maximize performance. |
+| `CMAKE_BUILD_TYPE`      |  `RelWithDebInfo` | Specifies build type (setting it to `Release` might yield a better performance, but would make debugging hard)|
 | `BOOST_ROOT`            |                | Boost install directory. Set if CMake fails to find Boost. |
 | `Boost_NO_SYSTEM_PATHS` | `false`        | Set to `true` to disable search in default system directories, if the wrong version of Boost is found. |
 | `Boost_NO_BOOST_CMAKE`  | `false`     | Set to `true` to disable search for Boost CMake file, if the wrong version of Boost is found. |
