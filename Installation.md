@@ -74,10 +74,10 @@ The ALPSCore library uses CMake as its build system.
    **Troubleshooting**:
 
      a. If your build generation seems to pick up the wrong Boost library,
-        the following may help: 
+        the following may help (note the mixed-case `Boost_` in some of the arguments!): 
 
           $ cmake .. -DBOOST_ROOT=/path/to/boost \
-                     -DBOOST_NO_SYSTEM_PATHS=ON \
+                     -DBoost_NO_SYSTEM_PATHS=ON \
                      -DBoost_NO_BOOST_CMAKE=ON
 
      b. To point CMake to the correct location of HDF5 library, set environment variable 
