@@ -8,6 +8,8 @@ Interface:
 
 #. The constructor needs ``(argc, argv)`` with an optional HDF5 path, or an (HDF5) archive with an optional path.
 
+#. A "broadcast constructor" is available, taking communicator and optional root process rank as the arguments.
+
 #. The parameters object can be constructed from an HDF5 archive or an INI
    file given as the first argument in the command line; the rest of the command line is then
    processed, overriding the options restored from the archive or read
@@ -29,8 +31,9 @@ Interface:
 
    Once assigned, parameter type cannot be changed.
 
-#. An attempt to read a parameter of a different type results in a silent type casting between the scalar types,
-   and results in exception if any of the types (LHS or RHS) are vector types or strings.
+#. Assigning a value of a different type to a parameter or assigning a parameter to a value of a different type is allowed if the resulting type cast is "lossless" (e.g., `bool` to `int` or `int` to `long`); otherwise, an exception is thrown.
+
+#. As a corollary, an assignment between a parameter containing a vector and a vector of a different size (or a scalar) results in exception. 
 
 #. Allowed scalar types: ``double``, ``int``, ``bool``, ``std::string``
 
@@ -75,8 +78,7 @@ Interface:
    their own option names. The description (the help message) can be
    redefined.
 
-#. Unknown (undeclared) parameters both in command line and in INI file are ignored --- (*FIXME* may set a
-   flag "unknown options are present" in a future version).
+#. Unknown (undeclared) parameters both in command line and in INI file are ignored.
              
 #. The ini-file format allows empty lines and comment lines, but not garbage lines.
 
@@ -97,29 +99,10 @@ Interface:
 
 Implementation notes
 ----------------------
+#. Parsing of the parameter file and the command line occurs, and the parameter map is populated at the first access to the parameters ("lazy parsing").
 
-#. The class CONTAINS a (mutable) ``std::map`` from parameters names
-   to ``option_type``, which is populated every time the file is
-   parsed. The class also delegates some methods of ``std::map``
-   (*may be removed in the future*)
+#. Defining a parameter invalidates the parameters object state, requesting re-parsing.
 
-#. When constructed from ``(argc,argv)``, the options are read from the command line first, then from a
-   parameter file in ini-file format. The name of the file must be
-   given in the command line. The command-line options take priority
-   over file options. The following specifications are devised:
-
-        #) The parser and the option map are combined --- it makes a user's life easier.
-                          
-        #) The parameters can be defined any time --- probably in the constructor
-           of the class that uses them. *However*, see a limitation below.
-
-        #) Defining an option invalidates the object state, requesting
-           re-parsing.
-
-        #) *Therefore*, currently an attempt to
-           define a parameter after loading the parameters object from an
-           archive or receiving it by MPI broadcast results in undefined
-           behavior (in particular, because the INI file may not be available).
-
-        #) Parsing occurs and the parameter map is populated at the first access to the parameters ("lazy parsing").
+#. *Therefore*, currently an attempt to define a parameter after loading the parameters object 
+from an archive or receiving it by MPI broadcast results in undefined behavior (in particular, because the INI file may not be available).
 
