@@ -2,7 +2,9 @@
 
 A typical simulation will rely on linking the simulation code to the libraries. This tutorial shows how to do this in the most simple case.
 
-1. Build and install the library according to the [[Installation instructions|Installation]]
+1. Build and install the library according to the [[Installation instructions|Installation]].
+
+   **NOTE**: If your project uses C++11 features, it is [strongly recommended](Known-problems-and-workarounds#a-project-using-alpscore-crashes-somewhere-in-boost) that you have ALPSCore compiled with C++11 too.
 
 1. Determine the location of ALPSCore on your system and set the ALPSCore_DIR environment variable to its location:
     
