@@ -7,4 +7,4 @@ The tutorials are aimed to showcase the different functionality of ALPSCore. We 
 * **[[How to use accumulators|Tutorial: accumulators]]** - Explain how accumulators can be used to collect data from a simulation.
 * **[[How to create a simulation|Tutorial: mc]]** - Simple examples to show how to write a simulation and collect data.
 * **[[How to link to ALPSCore|Tutorial: link]]** - How to set your environment to properly use ALPSCore.
-* **[[How to extract simulation data|Tutorial: Extracting simulation data]]** - How to set your environment to properly use ALPSCore.
+* **[[How to extract simulation data|Tutorial: Extracting simulation data]]** - How to extract data from a set of HDF5 files created by a series of simulations.
