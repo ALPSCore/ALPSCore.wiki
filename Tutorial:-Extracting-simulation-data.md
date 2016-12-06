@@ -16,18 +16,18 @@ temperatures at which the simulations were run.
 
 Compose [CMakeList.txt](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/many_points/process/CMakeLists.txt) file and build and compile program [[the usual way|Tutorial: link]]:
 ```bash
-    $ mkdir build
-    $ cd build
-    $ export ALPSCore_DIR=/where/alpscore/installed
-    $ cmake ..
-    $ make
+$ mkdir build
+$ cd build
+$ export ALPSCore_DIR=/where/alpscore/installed
+$ cmake ..
+$ make
 ```
 
 ## Step 3: Download and unpack the test set. ##
 Download the [simulation result files](data/ising_result_files.tar.gz) into your build
 directory. Then unpack it:
 ```bash
-    $ tar -xzf ising_result_files.tar.gz 
+$ tar -xzf ising_result_files.tar.gz 
 ```
 You should get a number of files matching the pattern
 `ising2_mc_t=*.out.h5` in your directory.
@@ -36,16 +36,16 @@ You should get a number of files matching the pattern
 ## Step 4: Run the program over the test set. ##
 
 ```bash
-    $ ./binder_cumulant *.out.h5 >table.dat
+$ ./binder_cumulant *.out.h5 >table.dat
 ```
 
 The resulting file [[table.dat|Example: Binder cumulant table computed from simulation data]] contains the values of Binder cumulant (and the error bars)
 as a function of temperature, ready to plot with Gnuplot:
 
 ```Gnuplot
-    gnuplot> set xlabel "Temperature"
-    gnuplot> set ylabel "Cumulant"
-    gnuplot> plot "table.dat" using 1:2:3 with error title 'Binder cumulant' lc 3, \
-                           "" using 1:2   with lines title "" lc 3
+gnuplot> set xlabel "Temperature"
+gnuplot> set ylabel "Cumulant"
+gnuplot> plot "table.dat" using 1:2:3 with error title 'Binder cumulant' lc 3, \
+                       "" using 1:2   with lines title "" lc 3
 ```
 ![Sample Binder cumulant graph](images/cumulant.png)
