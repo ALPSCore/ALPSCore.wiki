@@ -39,7 +39,7 @@ You should get a number of files matching the pattern
     $ ./binder_cumulant *.out.h5 >table.dat
 ```
 
-The resulting file [[table.dat|Example: Binder cumulant table computed from simulation data]] contains the values of Binder cumulant
+The resulting file [[table.dat|Example: Binder cumulant table computed from simulation data]] contains the values of Binder cumulant (and the error bars)
 as a function of temperature, ready to plot with Gnuplot:
 
 ```Gnuplot
