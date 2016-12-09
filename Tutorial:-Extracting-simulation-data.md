@@ -30,7 +30,7 @@ directory. Then unpack it:
 $ tar -xzf ising_result_files.tar.gz 
 ```
 You should get a number of files matching the pattern
-`ising2_mc_t=*.out.h5` in your directory.
+`ising2_t=*.out.h5` in your directory.
 
 
 ## Step 4: Run the program over the test set. ##
