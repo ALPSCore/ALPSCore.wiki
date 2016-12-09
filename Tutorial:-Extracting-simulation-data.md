@@ -45,7 +45,7 @@ as a function of temperature, ready to plot with Gnuplot:
 ```Gnuplot
 gnuplot> set xlabel "Temperature"
 gnuplot> set ylabel "Cumulant"
-gnuplot> plot "table.dat" using 1:2:3 with error title 'Binder cumulant' lc 3, \
+gnuplot> plot "table.dat" using 1:2:3 with error title 'Binder cumulant (L=6)' lc 3, \
                        "" using 1:2   with lines title "" lc 3
 ```
 ![Sample Binder cumulant graph](images/cumulant.png)
