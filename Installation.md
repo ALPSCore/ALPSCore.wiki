@@ -93,7 +93,9 @@ The ALPSCore library uses CMake as its build system.
      $ mv ../save_CMakeLists.txt ../CMakeLists.txt
      ```
 
-     d. See also a page listing [known problems](Known-problems-and-workarounds).
+     d. On most high performance computers with non-standard environments, e.g. crays/blue genes, you will get the best results by using the wrapper compilers and enabling static linking (see [CMake and environment variables affecting ALPSCore build](CMake-and-environment-variables-affecting-ALPSCore-build).
+
+     e. See also a page listing [known problems](Known-problems-and-workarounds).
 
    For more information, see [CMake and environment variables affecting ALPSCore build](CMake-and-environment-variables-affecting-ALPSCore-build).
 
