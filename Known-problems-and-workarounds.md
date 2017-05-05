@@ -41,3 +41,44 @@ HDF5 v.1.10.0-patch1 has a [known problem](https://lists.phys.ethz.ch/pipermail/
 1. **Preferred**: Do not use HDF5 1.10.0-patch1; use HDF5 1.18 (e.g., MacPort [`hdf5-18`](https://www.macports.org/ports.php?by=name&substr=hdf5-18));
 
 1. Download the source, patch and build HDF5; the patch can be found in the [issue #290 discussion](https://github.com/ALPSCore/ALPSCore/issues/290#issuecomment-280449046).
+
+
+# Compilation with IBM's `xlc++` compiler (e.g., on IBM Power8) fails
+
+## Symptoms
+Running `make` fails shortly, with some unintelligible errors from inside `Boost`, like this:
+```
+In file included from ..../boost/lexical_cast.hpp:30:
+[...]
+In file included from ..../boost/range/concepts.hpp:19:
+..../boost/concept_check.hpp:70:3: error: pasting formed 'BOOST_PP_SEQ_SIZE_0(', an invalid preprocessing token
+  BOOST_concept(Integer, (T))
+  ^
+```
+
+## Possible reasons
+This is a [problem known by Boost](https://svn.boost.org/trac/boost/ticket/12310) and [IBM](http://www-01.ibm.com/support/docview.wss?uid=swg27047524) (see also ["Building Boost libraries using the xlcpp toolset..."](https://www.ibm.com/developerworks/library/i-building-boost-libraries-using-xlcpp-toolset-trs/index.html)).
+
+## Workarounds
+Add the following to your compilation flags: `-qnoxlcompatmacros`. Your CMake invocation can look like:
+```
+$ cmake -DCMAKE_CXX_FLAGS='-qnoxlcompatmacros' /path/to/alpscore/sources
+```
+
+# Compilation with IBM's `xlc++` compiler (e.g., on IBM Power8) issues warnings about lost optimization opportunities
+
+## Symptoms
+When `make` is running, multiple compiler warnings are seen, like this:
+```
+Additional optimization may be attained by recompiling and specifying MAXMEM option with a value greater than 8192
+```
+
+## Possible reasons
+`xlc++` by default limits the memory available for `-O2` optimization to 8192 KB.
+
+## Workarounds
+You can allow the compiler to use all available memory, by setting a compiler option `-qmaxmem` to `-1`, like this:
+```
+$ cmake -DCMAKE_CXX_FLAGS='-qmaxmem=-1 -qnoxlcompatmacros' /path/to/alpscore/sources
+```
+
