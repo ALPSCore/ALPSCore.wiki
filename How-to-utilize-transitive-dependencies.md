@@ -1,4 +1,4 @@
-# How to utilize ALPSCore's own dependencies (e.g. Eigen)
+# How to utilize ALPSCore's own dependencies (a.k.a. "I've heard that ALPSCore provides Eigen?")
 
 ## Introduction
 
