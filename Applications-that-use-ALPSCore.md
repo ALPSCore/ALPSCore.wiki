@@ -1,4 +1,8 @@
-This page will (we hope!) get expanded as the time goes.
+This page will get expanded as new open source codes are added.
+
+1. Jonas Greitemann, Lode Pollet, " Lecture notes on Diagrammatic Monte Carlo for the Fröhlich polaron", arXiv:1711.03044.
+
+    > Abstract:      This text originated from a number of lectures taught at various summer schools over the past two years, aiming to introduce the diagrammatic Monte Carlo method. These notes are intended as a detailed discussion on how to implement the diagrammatic Monte Carlo method for a physical system which is technically simple and where it works extremely well, namely the Fr\"ohlich polaron problem. They are not intended as a review on the physics of polarons, nor as a review of all problems where the method has been used. Sampling schemes for the Green function as well as the self-energy in the bare and skeleton (bold) expansion are disclosed in full detail. We discuss the Monte Carlo updates as well as techniques on how to perform the Fourier transforms for functions with discontinuities. Sample codes are made available online. After working through these notes, the reader will be well equipped to explore the richness of the diagrammatic Monte Carlo method for quantum many-body systems.
 
 1. Andrey E. Antipov, James P.F. LeBlanc, Emanuel Gull, "Opendf - An Implementation of the Dual Fermion Method for Strongly Correlated Systems", Physics Procedia, Volume 68, 2015, Pages 43-51, ISSN 1875-3892, http://dx.doi.org/10.1016/j.phpro.2015.07.107.
 
