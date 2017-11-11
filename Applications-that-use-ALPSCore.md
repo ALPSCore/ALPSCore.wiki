@@ -1,4 +1,4 @@
-This page will get expanded as new open source codes are added.
+This page will get expanded as new open source codes are added. Please also have a look at the [papers citing the alpscore paper](https://arxiv.org/ct?url=http%3A%2F%2Fdx.doi.org%2F10%252E1016%2Fj%252Ecpc%252E2016%252E12%252E009&v=4bcf7189)
 
 1. Jonas Greitemann, Lode Pollet, " Lecture notes on Diagrammatic Monte Carlo for the Fröhlich polaron", arXiv:1711.03044, https://arxiv.org/abs/1711.03044.
 
