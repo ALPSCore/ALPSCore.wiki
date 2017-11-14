@@ -3,10 +3,10 @@ This details the progress of the ALEA library in a management-friendly traffic l
 Accumulators    | Prio | Progress
 ------------|-------------:|---------------------
 `mean_acc` | 1 | ![](http://progressed.io/bar/100)
-`var_acc` | 1 |![](http://progressed.io/bar/100)
-`cov_acc` | 1 |![](http://progressed.io/bar/100)
-`autocorr_acc` | 1 |![](http://progressed.io/bar/90)
-`batch_acc` | 1 |![](http://progressed.io/bar/80)
+`var_acc` | 1 |![](http://progressed.io/bar/80)
+`cov_acc` | 1 |![](http://progressed.io/bar/80)
+`autocorr_acc` | 1 |![](http://progressed.io/bar/80)
+`batch_acc` | 1 |![](http://progressed.io/bar/60)
 **Variance Strategies** |
 `circular_var` | 1 |![](http://progressed.io/bar/100)
 `elliptic_var` | 2 |![](http://progressed.io/bar/100)
