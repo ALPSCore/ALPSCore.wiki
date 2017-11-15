@@ -1,8 +1,8 @@
 This page will get expanded as new open source codes are added. Please also have a look at the [papers citing the alpscore paper](https://arxiv.org/ct?url=http%3A%2F%2Fdx.doi.org%2F10%252E1016%2Fj%252Ecpc%252E2016%252E12%252E009&v=4bcf7189)
 
-1. Olga Goulko, Alexander Gaenko, Emanuel Gull, Nikolay Prokof'ev, and Boris Svistunov, "Implementation of the Bin Hierarchy Method for restoring a smooth function from a sampled histogram", arXiv:1711.04316, https://arxiv.org/abs/1711.4316.
+<!-- 1. Olga Goulko, Alexander Gaenko, Emanuel Gull, Nikolay Prokof'ev, and Boris Svistunov, "Implementation of the Bin Hierarchy Method for restoring a smooth function from a sampled histogram", arXiv:1711.04316, https://arxiv.org/abs/1711.4316.
 
-    > Abstract:  We present 𝙱𝙷𝙼, a tool for restoring a smooth function from a sampled histogram using the bin hierarchy method. The theoretical background of the method is presented in [arXiv:1707.07625]. The code automatically generates a smooth polynomial spline with the minimal acceptable number of knots from the input data. It works universally for any sufficiently regular shaped distribution and any level of data quality, requiring almost no external parameter specification. It is particularly useful for large-scale numerical data analysis. This paper explains the details of the implementation and the use of the program. .
+    > Abstract:  We present 𝙱𝙷𝙼, a tool for restoring a smooth function from a sampled histogram using the bin hierarchy method. The theoretical background of the method is presented in [arXiv:1707.07625]. The code automatically generates a smooth polynomial spline with the minimal acceptable number of knots from the input data. It works universally for any sufficiently regular shaped distribution and any level of data quality, requiring almost no external parameter specification. It is particularly useful for large-scale numerical data analysis. This paper explains the details of the implementation and the use of the program. . -->
 
 1. Jonas Greitemann, Lode Pollet, " Lecture notes on Diagrammatic Monte Carlo for the Fröhlich polaron", arXiv:1711.03044, https://arxiv.org/abs/1711.03044.
 
