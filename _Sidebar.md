@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Overview]]
+* [[Known problems | Known problems and workarounds]]
 * [[Tutorials]]
 * [[Installation]]
 * [[Developer | Developer guidelines]]
