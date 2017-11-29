@@ -10,17 +10,17 @@ Component    | Prio | Progress | Test coverage
 `batch_acc` | 1 |![](http://progressed.io/bar/90) | ![](http://progressed.io/bar/70)
 `accumulator` (variant) | 4 |![](http://progressed.io/bar/0) | ![](http://progressed.io/bar/0)
 **Data and Results** |
-`mean_result` | 1 | ![](http://progressed.io/bar/70) | ![](http://progressed.io/bar/70)
+`mean_result` | 1 | ![](http://progressed.io/bar/90) | ![](http://progressed.io/bar/70)
 `var_result` | 1 |![](http://progressed.io/bar/70) | ![](http://progressed.io/bar/40)
 `cov_result` | 1 |![](http://progressed.io/bar/70) | ![](http://progressed.io/bar/40)
 `autocorr_result` | 1 |![](http://progressed.io/bar/70) | ![](http://progressed.io/bar/40)
-`batch_result` | 1 |![](http://progressed.io/bar/50) | ![](http://progressed.io/bar/20)
-`result` (variant) | 3 |![](http://progressed.io/bar/10) | ![](http://progressed.io/bar/0)
+`batch_result` | 1 |![](http://progressed.io/bar/70) | ![](http://progressed.io/bar/20)
+`result` (variant) | 3 |![](http://progressed.io/bar/70) | ![](http://progressed.io/bar/0)
 **Variance Strategies** |
 `circular_var` | 1 |![](http://progressed.io/bar/100) | ![](http://progressed.io/bar/0)
 `elliptic_var` | 2 |![](http://progressed.io/bar/100) | ![](http://progressed.io/bar/0)
 **Transformers** |
-`linear` | 2 | ![](http://progressed.io/bar/0) | ![](http://progressed.io/bar/0)
+`linear` | 2 | ![](http://progressed.io/bar/70) | ![](http://progressed.io/bar/0)
 `jackknife` | 2 | ![](http://progressed.io/bar/70) | ![](http://progressed.io/bar/0)
 `bootstrap` | 3 | ![](http://progressed.io/bar/0) | ![](http://progressed.io/bar/0)
 **Plug-ins** |
