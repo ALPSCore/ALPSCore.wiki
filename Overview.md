@@ -50,11 +50,6 @@ MPI and OpenMP parallel programming techniques. The task of including
 high-performance parallelized kernels into high-level language
 framework, although technically feasible, is far from being trivial.
 
-***Warning:** Some parts of ALPSCore are known to be currently thread-unsafe.
-These include `alps::accumulators::accumulator_set` class and Monte Carlo
-simulation class `alps::mcbase`. Using them in a multi-threaded context
-will result in intricate, hard-to-find bugs.*
-
 # Summary
 
 The purpose of the ALPS core libraries is to reduce the user's
@@ -74,3 +69,4 @@ requirements are addressed via documented code, modular structure, and
 
 ## Learn more
 * [[Overview Infrastructure]] : links to the project infrastructure setup (website, continuous integration, *etc.*)
+* [[Known problems | Known problems and workarounds]] : the list of known problems and possible workarounds
