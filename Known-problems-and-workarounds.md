@@ -1,3 +1,22 @@
+# Lack of thread-safety in ALPSCore accumulators code
+
+## Symptoms
+Your multithreaded program (that uses OpenMP or HPX or ... — in short, any [shared-memory programming model](https://en.wikipedia.org/wiki/Parallel_programming_model#Shared_memory)) experience intermittent, hard-to-reproduce issues.
+
+## Possible reasons
+
+Currently, ALPSCore is written in C++03 (transition to C++11 is underway as of Dec-1-2017). C++03 abstract machine lacks any notion of threads and shared memory. Therefore, we must issue the following 
+***warning:** Some parts of ALPSCore are known to be currently thread-unsafe.
+These include `alps::accumulators::accumulator_set` class and Monte Carlo
+simulation class `alps::mcbase`. Using them in a multi-threaded context
+will result in intricate, hard-to-find bugs.*
+
+This situation is expected to change shortly.
+
+## Workarounds
+
+Essentially, it becomes the library caller's responsibility to ensure the thread-safety. The exact way of doing this depends on the mutlithreaded framework that you use: please see the [relevant discussion](https://github.com/ALPSCore/ALPSCore/issues/372#issuecomment-344308056).
+
 # Cannot find HDF5 on Mac with CMake 3.6.0
 
 ## Symptoms
@@ -81,4 +100,3 @@ You can allow the compiler to use all available memory, by setting a compiler op
 ```
 $ cmake -DCMAKE_CXX_FLAGS='-qmaxmem=-1 -qnoxlcompatmacros' /path/to/alpscore/sources
 ```
-
