@@ -71,6 +71,12 @@ The ALPSCore library uses CMake as its build system.
         $ cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/where/to/install/ALPSCore
    You can also have a look at the [build.jenkins.sh](https://github.com/ALPSCore/ALPSCore/blob/master/common/build/build.jenkins.sh) file in the directory [common/build](https://github.com/ALPSCore/ALPSCore/tree/master/common/build). This outlines some of the common options used by our automatic build system.
 
+    You must compile the ALPSCore libraries and all your codes which depend on the ALPScore libraries with the same C++ standard for ABI compatibility.
+
+    At version 2.1.0, the new CMake flag "ALPS_CXX_STD" was introduced. This option allows to choose C++ standard to compile ALPSCore with. This flag can be set to either c++03, c++11, c++14 or custom (e.g. -DALPS_CXX_STD=c++11). For > version 2.1.1, c++03 is not supported. This flag defaults to c++03 for <= version 2.11. CMake will set appropriate compiler flags. You can see what flag is actually passed to the compiler by setting "-DCMAKE_VERBOSE_MAKEFILE=ON". If CMake failed to set an appropriate flag, you can set a compilation flag manually as '-DALPS_CXX_STD=custom -DCMAKE_CXX_FLAGS="-std=c++14"'.
+    
+    If ALPS_CXX_STD was not set to custom, the compilation flag set by CMake (e.g. -std=c++11) will automatically propagate to the build of your code. In these cases, you should not set these flags manually in building your code. If ALPS_CXX_STD was set to custom, you must set the sampling compilation flag of the C++ standard in building your code through CMAKE_CXX_FLAGS.
+
    **Troubleshooting**:
 
      a. If your build generation seems to pick up the wrong Boost library,
