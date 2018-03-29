@@ -1,5 +1,5 @@
 ## Table of Contents
-   test
+
  * [Prerequisites](#prerequisites)
     * [Obtaining ALPSCore](#obtaining-alpscore)
       * [From package managers](#from-package-managers)
