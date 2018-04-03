@@ -1,3 +1,50 @@
+# Compilation failure in C++14 mode (when using Boost <= 1.58)
+
+## Symptoms
+
+As discussed in [issue #465](https://github.com/ALPSCore/ALPSCore/issues/465#issuecomment-378250432) and [issue #497](https://github.com/ALPSCore/ALPSCore/issues/497): the compilation fails with messages like
+
+```
+Building CXX object accumulators/CMakeFiles/alps-accumulators.dir/src/accumulator_wrapper.cpp.o
+.../params/src/dict_value.cpp:181:17: error: 
+call to 'apply_visitor' is ambiguous
+                boost::apply_visitor(print_visitor(s), dv.val_);
+                       ^~~~~~~~~~~~~~~~~~~~
+/usr/include/boost/variant/detail/apply_visitor_unary.hpp:82:1: note: candidate function [with Visitor = alps::params_ns::(anonymous
+      namespace)::print_visitor, Visitable = const
+      boost::variant<boost::detail::variant::over_sequence<boost::mpl::l_item<mpl_::long_<17>,
+      alps::params_ns::detail::None, boost::mpl::l_item<mpl_::long_<16>, bool,
+      boost::mpl::l_item<mpl_::long_<15>, int,
+      boost::mpl::l_item<mpl_::long_<14>, unsigned int,
+      boost::mpl::l_item<mpl_::long_<13>, long,
+      boost::mpl::l_item<mpl_::long_<12>, unsigned long,
+      boost::mpl::l_item<mpl_::long_<11>, float,
+      boost::mpl::l_item<mpl_::long_<10>, double,
+      boost::mpl::l_item<mpl_::long_<9>, std::basic_string<char>,
+      boost::mpl::l_item<mpl_::long_<8>, std::vector<bool, std::allocator<bool>
+      >, boost::mpl::l_item<mpl_::long_<7>, std::vector<int, std::allocator<int>
+      >, boost::mpl::l_item<mpl_::long_<6>, std::vector<unsigned int,
+      std::allocator<unsigned int> >, boost::mpl::l_item<mpl_::long_<5>,
+      std::vector<long, std::allocator<long> >,
+      boost::mpl::l_item<mpl_::long_<4>, std::vector<unsigned long,
+      std::allocator<unsigned long> >, boost::mpl::l_item<mpl_::long_<3>,
+      std::vector<float, std::allocator<float> >,
+      boost::mpl::l_item<mpl_::long_<2>, std::vector<double,
+      std::allocator<double> >, boost::mpl::l_item<mpl_::long_<1>,
+      std::vector<std::basic_string<char>,
+      std::allocator<std::basic_string<char> > >, boost::mpl::l_end> > > > > > >
+      > > > > > > > > > > >>]
+.......
+```
+
+## Possible reasons
+
+This is a [known bug in Boost 1.58](https://svn.boost.org/trac10/ticket/11251), see https://svn.boost.org/trac10/ticket/11251 . 
+
+## Solution
+
+As of 3-Apr-2018: If possible, try to use a newer version of Boost (1.59+) or stick to C++11 for the time being, till a workaround is implemented in ALPSCore.
+
 # Lack of thread-safety in ALPSCore accumulators code
 
 ## Symptoms
