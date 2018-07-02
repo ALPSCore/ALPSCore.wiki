@@ -1,3 +1,36 @@
+# Project that uses ALPSCore on MacOS (OS X) fails in CMake stage
+
+## Symptoms
+
+You are building your project using the same default C++ compiler that you used to build ALPSCore. However, running CMake on your project fails with the message similar to:
+
+```
+The C++ compiler used to build your project should exactly match the C++
+compiler that was used to build ALPSCore.
+ALPSCore C++ compiler ID: AppleClang
+ALPSCore C++ compiler version: 7.0.2.7000181
+Current C++ compiler ID: Clang
+Current C++ compiler version: 7.0.2.7000181
+Current C++ compiler:    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++
+```
+
+## Possible reasons
+
+Does your project's `CMakeLists.txt` contain the following line?
+```
+cmake_minimum_required (VERSION 2.8.12)
+```
+
+CMake changed the way it describes MacOS compiler around CMake 3.0. If ALPSCore is compiled with CMake 3.1+, but your project requests behavior as of CMake 2.8.12, CMake [mis-]detects a compiler mismatch.
+
+## Additional information
+
+See [the corresponding CMake policy](https://cmake.org/cmake/help/v3.0/policy/CMP0025.html), and the discussion in [issue #424](https://github.com/ALPSCore/ALPSCore/issues/424) and [issue #444](https://github.com/ALPSCore/ALPSCore/issues/444).
+
+## Solution
+
+Change the requested CMake version by setting `cmake_minimum_required (VERSION 3.1)` (you may get a [skeletal `CMakeLists.txt` file](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/linking/CMakeLists.txt) from [ALPSCore tutorial](./Tutorial%3A-link)).
+
 # Compilation failure in C++14 mode (when using Boost <= 1.58)
 
 ## Symptoms
