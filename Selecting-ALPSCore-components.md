@@ -1,6 +1,6 @@
-# Selecting ALPSCore modules
+# Selecting ALPSCore components
 
-Sometimes, you need only part of functionality that is provided by ALPSCore. In case you do not need to have all ALPSCore components available, there is a way to select components to build and install.
+Sometimes, you need only part of functionality that is provided by ALPSCore. In case you do not need to have all ALPSCore components available (e.g., to reduce compilation time), there is a way to select components to build and install.
 
 1. To exclude a component (and its testsuite) from being built, add
    it's name to CMake list `ALPS_MODULES_DISABLE`. For example, to exclude Accumulators and Monte Carlo components:
