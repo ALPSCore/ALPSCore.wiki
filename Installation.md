@@ -17,6 +17,7 @@ To install ALPSCore, the following is needed:
 1. CMake >= 3.1 (*NOTE*: CMake 3.6.0 on Mac has a [known problem](Known-problems-and-workarounds))
 1. HDF5 library 1.8.x (*NOTE*: HDF5 1.10 has a [known problem](Known-problems-and-workarounds#some-hdf5-related-tests-fail))
 1. Boost >= 1.56.0
+1. Eigen 3.3.4 (can be requested to be downloaded automatically)
 
 Optional requirements:
 
