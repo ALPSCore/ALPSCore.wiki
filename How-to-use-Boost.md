@@ -29,4 +29,4 @@ ALPSCore does not use Boost binary libraries, but your code should use the same 
         $ cd build
         $ cmake ..
 ```
-[Boost headers `#include`d in your code](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/use_boost/use_boost_fs.cpp#L13) and the Boost will automatically be the ones used to build ALPSCore, and CMake will use the [correct Boost libraries](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/use_boost/CMakeLists.txt#26).
+[Boost headers `#include`d in your code](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/use_boost/use_boost_fs.cpp#L13) and the Boost will automatically be the ones used to build ALPSCore, and CMake will use the [correct Boost libraries](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/use_boost/CMakeLists.txt#L26).
