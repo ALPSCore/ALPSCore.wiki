@@ -12,13 +12,17 @@ The CMake variables (settable via `-D`_variable_`=`_value_) that affect the buil
 | `ENABLE_MPI`            | `ON`        | Enable MPI build (`OFF` to disable).
 | `Testing`               | `ON`        | Build unit tests &mdash; recommended! (Set to `OFF` to skip building tests). |
 | `ALPS_BUILD_TYPE`     | `dynamic`        | Can be `dynamic` or `static`: Build ALPSCore as dynamic (a.k.a. "shared") or as static libraries, respectively. It is advised to remove `CMakeCache.txt` and rerun CMake if you changed this.|
-
-
+| `EIGEN3_INCLUDE_DIR` |    | Location of Eigen3 headers (containing `Eigen` subdirectory)|
+| `Eigen3_DIR`         |    | Location of CMake-based Eigen3 installation (containing `Eigen3Config.cmake`)
+| `ALPS_INSTALL_EIGEN` | `no` | set to `yes` to request downloading and co-installation of Eigen3 |
+| `ALPS_EIGEN_UNPACK_DIR` | (autodetected) | directory where to unpack Eigen3 for co-installation |
+| `ALPS_EIGEN_TGZ_FILE`   | (autodetected) | location of Eigen3 archive to unpack |
 
 Also, the build is affected by the following environment variables (but the CMake variables listed above take precedence):
 
-| Variable   | Comment | 
-| --------   | ------- |
-| CXX        | Path to C++ compiler executable. Clear the build directory and rerun CMake if you changed this.|
-| BOOST_ROOT | Boost install directory. Set if CMake fails to find Boost. |
-| HDF5_ROOT  | HDF5 install directory. Set if CMake fails to find HDF5. |
+| Variable     | Comment | 
+| --------     | ------- |
+| `CXX`        | Path to C++ compiler executable. Clear the build directory and rerun CMake if you changed this.|
+| `BOOST_ROOT` | Boost install directory. Set if CMake fails to find Boost. |
+| `HDF5_ROOT`  | HDF5 install directory. Set if CMake fails to find HDF5. |
+| `Eigen3_DIR` | Eigen3 install directory. Set if you use CMake-based installation of Eigen3 |
