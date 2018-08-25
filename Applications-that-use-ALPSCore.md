@@ -17,3 +17,7 @@ This page will get expanded as new open source codes are added. Please also have
 
 1. Hiroshi Shinaoka, Emanuel Gull, Philipp Werner "Continuous-time hybridization expansion quantum impurity solver for multi-orbital systems with complex hybridizations", 	[arXiv:1609.09559, published in Computer Physics Communications](https://arxiv.org/abs/1609.09559)
     >We describe an open-source implementation of the continuous-time hybridization-expansion quantum Monte Carlo method for impurity models with general instantaneous two-body interactions and complex hybridization functions. The code is built on the ALPS libraries (Applications and Libraries for Physics Simulations).
+
+
+1. Hiroshi Shinaoka, Yusuke Nomura, Emanuel Gull "Efficient implementation of the continuous-time interaction-expansion quantum Monte Carlo method", 	[arXiv:1807.05238](https://arxiv.org/abs/1807.05238)
+    >We describe an open-source implementation of the continuous-time interaction-expansion quantum Monte Carlo method for cluster-type impurity models with onsite Coulomb interactions and complex Weiss functions. The code is based on the ALPS libraries.
