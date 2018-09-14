@@ -19,14 +19,14 @@ That means, to avoid problems when using Boost libraries in your code that also 
 1. Build and install the library according to the [[Installation instructions|Installation]]. ALPSCore will use Boost installed on your system. If necessary, set CMake or environment variables that will hint CMake to find the version of Boost you are going to use for your application (those variables are listed in the [`findBoost` manual](https://cmake.org/cmake/help/latest/module/FindBoost.html).
 
 2. Set the `ALPSCore_DIR` environment variable to point to the ALPSCore installation directory:
-```sh
+```
         $ export ALPSCore_DIR=/path/to/your/ALPSCore/Installation
 ```
 
 3. Adapt a [sample `CMakeList.txt` file](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/use_boost/CMakeLists.txt) to reflect your code. Especially, [request exactly the same Boost version as was used by ALPSCore](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/use_boost/CMakeLists.txt#L28).
 
 4. Compile the code as usual:
-```sh
+```
         $ mkdir build
         $ cd build
         $ cmake ..
