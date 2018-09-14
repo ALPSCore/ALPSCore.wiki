@@ -12,16 +12,18 @@ ALPSCore depends on header-only Boost, therefore the approach is identical to [[
 
 ## Using Boost libraries from your code
 
-ALPSCore does not use Boost binary libraries, but your code should use the same version of Boost as ALPSCore does. ALPSCore package tries its best to direct CMake to the correct version of Boost; all your need is:
+ALPSCore does not use Boost binary libraries, but your code should use the same version of Boost as ALPSCore does. If ALPSCore module [is requested](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/use_boost/CMakeLists.txt#L13) *before* [Boost](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/use_boost/CMakeLists.txt#L28), the ALPSCore package tries its best to direct CMake to the correct version of Boost (to be more specific, the hints that has been given to ALPSCore to find Boost during ALPSCore build get remembered passed to the invocation of `find_package(Boost)` in your CMake script). To catch any discrepancies, you should [explicitly request the same version of Boost as was used to build ALPSCore](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/use_boost/CMakeLists.txt#L28); it is stored in the CMake variable `ALPSCore_BOOST_VERSION`.
 
-1. Build and install the library according to the [[Installation instructions|Installation]]. ALPSCore will use Boost installed on your system.
+That means, to avoid problems when using Boost libraries in your code that also uses ALPSCore, you should:
+
+1. Build and install the library according to the [[Installation instructions|Installation]]. ALPSCore will use Boost installed on your system. If necessary, set CMake or environment variables that will hint CMake to find the version of Boost you are going to use for your application (those variables are listed in the [`findBoost` manual](https://cmake.org/cmake/help/latest/module/FindBoost.html).
 
 2. Set the `ALPSCore_DIR` environment variable to point to the ALPSCore installation directory:
 ```sh
         $ export ALPSCore_DIR=/path/to/your/ALPSCore/Installation
 ```
 
-3. Adapt a [sample `CMakeList.txt` file](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/use_boost/CMakeLists.txt) to reflect your code.
+3. Adapt a [sample `CMakeList.txt` file](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/use_boost/CMakeLists.txt) to reflect your code. Especially, [request exactly the same Boost version as was used by ALPSCore](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/use_boost/CMakeLists.txt#L28).
 
 4. Compile the code as usual:
 ```sh
@@ -29,4 +31,5 @@ ALPSCore does not use Boost binary libraries, but your code should use the same 
         $ cd build
         $ cmake ..
 ```
-[Boost headers `#include`d in your code](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/use_boost/use_boost_fs.cpp#L13) and the Boost will automatically be the ones used to build ALPSCore, and CMake will use the [correct Boost libraries](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/use_boost/CMakeLists.txt#L26).
+[Boost headers `#include`d in your code](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/use_boost/use_boost_fs.cpp#L13) and the Boost will automatically be the ones used to build ALPSCore, and CMake will use the [correct Boost libraries](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/use_boost/CMakeLists.txt#L30).
+
