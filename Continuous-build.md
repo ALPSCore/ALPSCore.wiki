@@ -1,3 +1,8 @@
+# This page is outdated
+
+*As of **Sep 24, 2018** this page does not describe the setup correctly. It will be updated shortly.* 
+
+
 # Continuous build setup
 The [continuous](http://en.wikipedia.org/wiki/Continuous_integration) [build](http://en.wikipedia.org/wiki/Build_automation) is meant to run at every commit, compile and run test on the latest, to get integration problems early.
 
