@@ -2,4 +2,4 @@ The ALPSCore overall infrastructure is distributed among different sites and res
 
 * [[Website]] - github pages hosts the ALPSCore website, while the domain is maintained at namecheap.org
 * [[Repository structure]] - github hosts the repository
-* [[Continuous build]] - the continuous build is hosted at Cloudbees and uses Jenkins
+* [[Continuous build]] - the continuous build uses TravisCI infrastructure
