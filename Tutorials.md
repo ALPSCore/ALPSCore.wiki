@@ -5,6 +5,7 @@ The tutorials are aimed to showcase the different functionality of ALPSCore. We 
 * **[[How to link to ALPSCore|Tutorial: link]]** - How to set your environment to properly use ALPSCore.
 * **[How to use transitive dependencies (e.g., Eigen)](How-to-utilize-transitive-dependencies)** - How make your code to use the same header-only libraries that ALPSCore was built with
 * **[[How to use Boost from my code|How to use Boost]]** - How make your code to use the same binary libraries that ALPSCore was built with
+* **[[How to use MPI together with ALPSCore]]** - How to make MPI calls from a program that uses ALPSCore.
 * **[[How to use parameters|Tutorial: parameters]]** - Provides examples to handle parameters (e.g. read them 
 from command-line, from .ini files, ...)
 * **[[How to use accumulators|Tutorial: accumulators]]** - Explain how accumulators can be used to collect data from a simulation.
