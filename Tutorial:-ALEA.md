@@ -106,4 +106,4 @@ format) though the `serialize()` method, which takes the abstract
 Example
 -------
 
-   - LINK MISSING, PULL REQUEST NOT APPROVED
+   - [Uncertainty Propagation Tutorial](https://github.com/ALPSCore/ALPSCore/tree/master/tutorials/alea/uncertainty_prop)
