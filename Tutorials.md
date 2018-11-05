@@ -8,7 +8,8 @@ The tutorials are aimed to showcase the different functionality of ALPSCore. We 
 * **[[How to use MPI together with ALPSCore]]** - How to make MPI calls from a program that uses ALPSCore.
 * **[[How to use parameters|Tutorial: parameters]]** - Provides examples to handle parameters (e.g. read them 
 from command-line, from .ini files, ...)
-* **[[How to use accumulators|Tutorial: accumulators]]** - Explain how accumulators can be used to collect data from a simulation.
+* **[[How to use ALEA|Tutorial: ALEA]]** - Explain how the new accumulators can be used to collect data from a simulation.
+* **[[How to use accumulators|Tutorial: accumulators]]** - Explain how the legacy accumulators can be used to collect data from a simulation.
 * **[[How to use hdf5|Tutorial: hdf5]]** - Provides examples to reading and writing data using hdf5.
 * **[[How to create a simulation|Tutorial: mc]]** - Simple examples to show how to write a simulation and collect data.
 * **[[How to extract simulation data|Tutorial: Extracting simulation data]]** - How to extract data from a set of HDF5 files created by a series of simulations.
