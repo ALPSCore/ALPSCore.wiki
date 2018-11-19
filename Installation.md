@@ -1,4 +1,6 @@
-## Prerequisites
+
+Prerequisites
+-------------
 
 To install ALPSCore, the following is needed:
 
@@ -13,7 +15,9 @@ Optional requirements:
  6. An MPI library and headers for compiling multi-cpu versions of the libraries.
  7. Doxygen for creating low-level documentation.
 
-## Obtaining ALPSCore
+ 
+Installing pre-packaged ALPSCore
+--------------------------------
 
  1. MacOS via [macports](http://macports.org)
 
@@ -30,7 +34,11 @@ For other systems: please file an issue to
 [let us know your system](https://github.com/ALPSCore/ALPSCore/issues?q=is%3Aopen)
 and we will try to add package files.
 
-## Manual source installation
+
+Manual source installation
+--------------------------
+
+### Obtaining the source code ###
 
 The ALPSCore package can be obtained by following methods:
 
@@ -50,7 +58,7 @@ The ALPSCore package can be obtained by following methods:
             $ tar -xzf ALPSCore.tar.gz
             $ cd ALPSCore*/
 
-### Compilation
+### Compilation ###
 
 The ALPSCore library uses CMake as its build system.
 
@@ -110,7 +118,7 @@ The ALPSCore library uses CMake as its build system.
    The ALPScore will be installed in the directory specified in step 3
    (``/where/to/install/ALPSCore`` in this example).
 
-### Troubleshooting
+### Troubleshooting ###
 
 1. If your build generation seems to pick up the wrong Boost library,
    the following may help (note the mixed-case `Boost_` in some of the arguments!):
@@ -128,7 +136,8 @@ The ALPSCore library uses CMake as its build system.
    in-source build, see
    [CMake FAQ](https://cmake.org/Wiki/CMake_FAQ#I_run_an_out-of-source_build_but_CMake_generates_in-source_anyway._Why.3F).
 
-   You should remove CMake-generated files from the source directory and redo the build. For example, this way (from the build directory):
+   You should remove CMake-generated files from the source directory and redo
+   the build. For example, this way (from the build directory):
 
         $ mv ../CMakeLists.txt ../save_CMakeLists.txt
         $ rm -rf ../CMake*
@@ -142,8 +151,8 @@ The ALPSCore library uses CMake as its build system.
 5. See also a page listing [known problems](Known-problems-and-workarounds).
 
 
-
-## Build your project with ALPSCore
+Build your project with ALPSCore
+--------------------------------
 
 To use ALPSCore, your project must utilize CMake build system. Add the
 following lines to your project's ``CMakeLists.txt``:
@@ -160,7 +169,9 @@ following lines to your project's ``CMakeLists.txt``:
         # Use ALPSCore_LIBRARIES variable to link to ALPSCore
         target_link_libraries(your_project_target ${ALPSCore_LIBRARIES})
 
-You can see a [`CMakeLists.txt`](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/mc/ising_mc/CMakeLists.txt) in an [example project](https://github.com/ALPSCore/ALPSCore/tree/master/tutorials/mc/ising_mc) at https://github.com/ALPSCore/ALPSCore/tree/master/tutorials/mc/ising_mc . To build the project:
+You can see a [`CMakeLists.txt`](https://github.com/ALPSCore/ALPSCore/blob/master/tutorials/mc/ising_mc/CMakeLists.txt)
+in an [example project](https://github.com/ALPSCore/ALPSCore/tree/master/tutorials/mc/ising_mc)
+at https://github.com/ALPSCore/ALPSCore/tree/master/tutorials/mc/ising_mc . To build the project:
 
         $ mkdir ~/alpscore-tutorial
         $ cd ~/alpscore-tutorial
