@@ -1,3 +1,31 @@
+# Build fails when compiling legacy Accumulators with a message "Killed" or "Terminated"
+
+## Symptoms
+Compilation fails without any apparent reason, no compilation error is printed. The build output looks like this:
+```diff
+ Scanning dependencies of target alps-accumulators
+ [ 27%] Building CXX object accumulators/CMakeFiles/alps-accumulators.dir/src/wrapper_set_hdf5.cpp.o
+-g++: fatal error: Killed signal terminated program cc1plus
+-compilation terminated.
+ make[2]: *** [accumulators/CMakeFiles/alps-accumulators.dir/src/wrapper_set_hdf5.cpp.o] Error 1
+ make[1]: *** [accumulators/CMakeFiles/alps-accumulators.dir/all] Error 2
+ make: *** [all] Error 2
+```
+
+## Possible reasons
+The compiler has likely run out of memory. This is especially likely in restricted environments, such as a login node on a cluster, or an interactive cluster job, or virtual machine instance or a container.
+
+You can verify the amount of available memory using commands `free -m` and `ulimit -d` (in bash) or `limit datasize` (in csh).
+
+## Additional information
+
+See the discussion in [issue #610](https://github.com/ALPSCore/ALPSCore/issues/610).
+
+## Solution
+
+To compile ALPSCore successfully, `g++` needs at least 2-3 GB of RAM. Consider increasing the memory limits, or compiling the library on a different node. 
+
+
 # Project that uses ALPSCore on MacOS (OS X) fails in CMake stage
 
 ## Symptoms
