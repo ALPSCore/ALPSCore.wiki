@@ -8,7 +8,7 @@ CMake provides a way to make a library's dependencies *transitive*, and ALPSCore
 
 The approach is virtually identical to the [generic linking example](Tutorial%3A-link). 
 
-1. Build and install the library according to the [[Installation instructions|Installation]]. ALPSCore will use Eigen installed on your system.
+1. Build and install the library according to the [Installation instructions](https://github.com/ALPSCore/ALPSCore/blob/master/INSTALL.md). ALPSCore will use Eigen installed on your system.
 
 2. Set the ALPSCore_DIR environment variable to point to the ALPSCore installation directory:
     
